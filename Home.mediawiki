@@ -1,69 +1,41 @@
+==Mission==
 
-<!-- ============================================= -->
-{|width="100%" cellspacing="0.5" cellpadding="0.5" style="margin-top:0.6em"
-|-
-|width="50%" valign="top" style="border:1px solid #CCF7CC;background:#EEFFEE;"|
-{{Main/frame
-|title = Mission
-|content = Mission
-}}
-|style="padding:4px;font-size:1px"|&nbsp;
-|width="50%" valign="top" style="border:1px solid #DDDDF7;background:#F7F7FF;"|
-{{Main/frame
-|title = Contacts
-|content = Contacts
-}}
-|-
-|style="font-size:0.6em;line-height:0.6em"|&nbsp;
-|-
-|width="50%" valign="top" |
-{{Main/frame
-|title = Opportunities
-|content = Opportunities
-}}
-|style="padding:4px;font-size:1px"|&nbsp;
-|width="50%" valign="top" |
-{{Main/frame
-|title = Areas of collaboration
-|content = Collaboration
-}}
-|-
-|style="font-size:0.6em;line-height:0.6em"|&nbsp;
-|-
-| valign="top"|
-<!-- ============================================= -->
-<!-- ============================================= -->
-<!-- ============================================= -->
-{{Main/frame
-|title = Skills required for collaboration
-|content = Skills
-}}
-|style="padding:4px;font-size:1px"|&nbsp;
-|width="50%" valign="top"|
-<!-- ============================================= -->
-{{Main/frame
-|title = Documentation
-|content = Documentation
-}}
-|-
-| valign="top"|
-<!-- ============================================= -->
-<!-- ============================================= -->
-<!-- ============================================= -->
-{{Main/frame
-|title = Download
-|content = Download
-}}
-|style="padding:4px;font-size:1px"|&nbsp;
-|width="50%" valign="top"|
-<!-- ============================================= -->
-{{Main/frame
-|title = Source code
-|content = Source
-}}
-<!-- ============================================= -->
-|}
-<!-- ==================================================== -->
-<!--
-No menu, no edit buttons for each section
--->__NOTOC__<!-- -->__NOEDITSECTION__<!--
+* Provide non-technical users an easy way to learn and manage the configuration of their application
+* Provide all users automatic configuration upgrades 
+* Provide developers a framework to minimize the work required to achieve this promise.
+
+Read more to learn about [[objectives and properties of Config-Model]]
+
+==Opportunities==
+
+* Reducing non-technical user confusion and mistakes during configuration file modifications. 
+* Time savings time during software upgrade by providing non-interactive configuration upgrades that merge user local configuration with new configuration requirements. 
+* Re-using these configuration tools to manage structured data beyond configuration files.
+* Encouraging project developers to re-think the structure and ease of use of their project's configuration.
+* Encouraging project developers to improve their project's configuration since migration is becoming easier on end users.
+
+==Documentation==
+
+* Getting started:
+** [[Using Config-Model]]
+** [[Creating models]]
+** [[Creating models just for upgrades]]
+* [[Available models and backends]]
+* [[Config-Model design]]
+
+==Download==
+
+* Download Perl distribution from [http://search.cpan.org/~ddumont/ CPAN]
+* On Debian/Ubuntu, run 'aptitude install libconfig-model-perl'
+* On Mageia, run 'yum install perl-Config-Model'
+
+==Contacts==
+
+User mailing list:
+* config-model-users at lists.sourceforge.net
+
+Author:
+* ddumont at cpan.org or domi.dumont at free.fr or dod at debian.org
+
+Source:
+* Github
