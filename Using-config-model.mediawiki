@@ -1,0 +1,46 @@
+== Editing configuration files ==
+
+=== /etc/LCDd.conf from lcdproc ===
+
+The first time, you need to run
+
+ cme edit lcdproc -force
+
+After, you can skip the <tt>-force</tt> option.
+
+If you don't like to click, you can run:
+
+ cme modify lcdproc <commands>
+
+For instance:
+
+ cme modify lcdproc 'server driver=imonlcd - imonlcd Device="/dev/lcd1" '
+
+For more details see [http://search.cpan.org/dist/Config-Model/cme cme doc] or 
+[http://search.cpan.org/dist/Config-Model/lib/Config/Model/models/LCDd.pod LCDd model doc]
+
+== Debian packaging ==
+
+Config::Model provides a model of Debian source package. This model is still incomplete but it already provide checks for several files including control and copyright file.
+
+To check your package run:
+
+ cme check dpkg
+
+You can upgrade your old files with:
+
+ config-edit migrate dpkg
+
+If some warnings are still displayed, you can try this command to fix the warnings (but create a backup before as the automatic fixes may not be what you want):
+
+ cme fix dpkg
+
+If you want an interactive way to edit or fix your files, run:
+
+ cme edit dpkg
+
+In the GUI, use menu:
+ * File -> check to check for errors
+ * File -> wizard to check for warnings (check the ''stop on warnings'' button)
+
+I agree that the GUI still needs some improvements (help is welcome there)
