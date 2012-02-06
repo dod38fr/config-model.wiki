@@ -1,0 +1,6 @@
+= Creating a configuration model =
+
+Model creation documentation is documented in the following pages:
+* [http://search.cpan.org/dist/Config-Model/lib/Config/Model/Manual/ModelCreationIntroduction.pod Creating a model]
+* [http://search.cpan.org/dist/Config-Model/lib/Config/Model/Cookbook/CreateModelFromDoc.pod Creating a model from config file documentation]
+* [http://search.cpan.org/dist/Config-Model/lib/Config/Model/Manual/ModelCreationAdvanced.pod Creating a model with advanced features]
