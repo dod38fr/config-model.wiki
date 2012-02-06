@@ -40,7 +40,7 @@ If you want an interactive way to edit or fix your files, run:
  cme edit dpkg
 
 In the GUI, use menu:
- * File -> check to check for errors
- * File -> wizard to check for warnings (check the ''stop on warnings'' button)
+* File -> check to check for errors
+* File -> wizard to check for warnings (check the ''stop on warnings'' button)
 
 I agree that the GUI still needs some improvements (help is welcome there)
