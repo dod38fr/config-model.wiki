@@ -16,7 +16,7 @@ For instance:
 
  cme modify lcdproc 'server driver=imonlcd - imonlcd Device="/dev/lcd1" '
 
-For more details see [http://search.cpan.org/dist/Config-Model/cme cme doc] or 
+For more details see [http://search.cpan.org/dist/Config-Model/script/cme cme doc] or 
 [http://search.cpan.org/dist/Config-Model/lib/Config/Model/models/LCDd.pod LCDd model doc]
 
 == Debian packaging ==
