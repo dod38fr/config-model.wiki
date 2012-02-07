@@ -1,0 +1,151 @@
+==Available models and configuration editors==
+
+These editors are available for the following applications:
+<table>
+  <tr>
+    <th>Application</th><th>module name</th><th>description</th><th>Status</th>
+  </tr>
+  <tr>
+    <td> Xorg </td>
+    <td> <a href="http://search.cpan.org/dist/Config-Model-Xorg/">config-model-xorg</a> </td>
+	<td> configuration model for Xorg. </td>
+	<td> Alpha. Lot of of items are still missing</td>
+  </tr>
+  <tr>
+    <td> OpenSsh </td>
+	<td> <a href="http://search.cpan.org/dist/Config-Model-OpenSsh">config-model-openssh</a> </td>
+	<td>Configuration model and editor for ''sshd_config'' and ''ssh_config'' and ''~/.ssh/config'')</td>
+	<td>Released </td>
+  </tr>
+  <tr>
+    <td> Krb5 </td>
+	<td> <a href="http://config-model.svn.sourceforge.net/viewvc/config-model/trunk/config-model-krb5/">Config::Model::Krb5</a> </td>
+	<td> Kerberos model (by Peter Knowles) </td>
+	<td> Orphaned - Looking for maintainer </td>
+  </tr>
+  <tr>
+    <td> Approx </td>
+	<td> <a href="http://config-model.svn.sourceforge.net/viewvc/config-model/trunk/config-model-approx/"> Config::Model::Approx</a> </td>
+	<td> configuration model for approx. This model is used as a <a href="http://wiki.debian.org/PackageConfigUpgrade">proof of concept to integrate Config::Model into Debian package upgrade</a> </td>
+	<td> Released </td>
+  </tr>
+  <tr>
+    <td> Nagios </td>
+	<td> Config::Model::Nagios </td>
+	<td> Nagios model (by Sébastien Aperghis Tramoni) </td>
+	<td> Under development </td>
+  </tr>
+  <tr>
+    <td> PopularityContest </td>
+	<td> in Config::Model </td>
+	<td> To edit /etc/popularity-contest.conf </td>
+	<td> Released  </td>
+  </tr>
+  <tr>
+    <td> Dpkg Copyright (aka DEP-5) </td>
+	<td> in Config::Model </td>
+	<td> While packaging for Debian, edit debian/copyright </td>
+	<td> Beta  </td>
+  </tr>
+  <tr>
+    <td> Dpkg Control </td>
+	<td> in Config::Model </td>
+	<td> While packaging for Debian, edit debian/control </td>
+	<td> Beta  </td>
+  </tr>
+  <tr>
+    <td> Lcdproc </td>
+	<td> in Config::Model </td>
+	<td> To edit /etc/LCDd.conf </td>
+	<td> Beta  </td>
+  </tr>
+  <tr>
+    <td> Fstab </td>
+	<td> in Config::Model </td>
+	<td> To edit ''/etc/fstab'' </td>
+	<td> Beta, lots of filesystems are missing  </td>
+  </tr>
+  <tr>
+    <td> Config::Model </td>
+	<td> <a href="http://search.cpan.org/dist/Config-Model-Itself/"> config-model-itself</a> </td>
+	<td> This one is a special case: it provides an editor to edit configuration ''model'' (not configuration data). This editor was used to create OpenSsh and PopCon models. </td>
+	<td> beta </td>
+  </tr>
+</table>
+
+==Available framework modules==
+
+<table>
+  <tr>
+    <th> '''module name''' </th><th> '''description''' </th><th> '''Status'''</th>
+  </tr>
+  <tr>
+    <td> <a href="http://search.cpan.org/dist/Config-Model"> config-model</a> </td>
+	<td> core framework that interprets configuration models </td>
+	<td> released</td>
+  </tr>
+  <tr>
+    <td> <a href="http://search.cpan.org/dist/Config-Model-CursesUI/"> config-model-cursesui</a> </td>
+	<td> Curses interface </td>
+	<td> beta</td>
+  </tr>
+  <tr>
+    <td> <a href="http://search.cpan.org/dist/Config-Model-TkUi"> config-model-tkui</a> </td>
+	<td> Perl/Tk graphical interface wih wizard </td>
+	<td> beta</td>
+  </tr>
+</table>
+
+==Available backend==
+
+<table>
+  <tr>
+    <th> '''Backend''' </th><th> '''Module''' </th><th> '''Comment support'''</th>
+  </tr>
+  <tr>
+    <td> Perl data structure </td>
+	<td> Built in <a href="http://search.cpan.org/dist/Config-Model"> Config::Model</a> </td>
+	<td> no</td>
+  </tr>
+  <tr>
+    <td> Ini file </td>
+	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/Backend/IniFile.pm"> Config::Model::Backend::IniFile</a> </td>
+	<td> yes</td>
+  </tr>
+  <tr>
+    <td> Shell variables </td>
+	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/Backend/ShellVar.pm"> Config::Model::Backend::ShellVar</a> </td>
+	<td> yes</td>
+  </tr>
+  <tr>
+    <td> Dpkg control syntax </td>
+	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/Backend/Debian/Dpkg/Control.pm"> Config::Model::Backend::Debian::Dpkg::Control</a> </td>
+	<td> no</td>
+  </tr>
+  <tr>
+    <td> Dpkg copyright syntax </td>
+	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/Backend/Debian/Dpkg/Copyright.pm"> Config::Model::Backend::Debian::Dpkg::Copyright</a> </td>
+	<td> no</td>
+  </tr>
+  <tr>
+    <td> Fstab syntax </td>
+	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/Backend/Fstab.pm"> Config::Model::Backend::Fstab</a> </td>
+	<td> yes</td>
+  </tr>
+  <tr>
+    <td> YAML </td>
+	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/Backend/Yaml.pm"> Config::Model::Backend::Yaml</a> </td>
+	<td> no</td>
+  </tr>
+  <tr>
+    <td> OpenSsh </td>
+	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model-OpenSsh/"> Config::Model::Backend::OpenSsh::Sshd and Config::Model::Backend::OpenSsh::Ssh</a> </td>
+	<td> yes</td>
+  </tr>
+  <tr>
+    <td> <a href="http://augeas.net">Augeas</a> </td>
+	<td> <a href="http://search.cpan.org/dist/Config-Model-Backend-Augeas/"> Config::Model::Backend::Augeas</a> </td>
+	<td> no</td>
+  </tr>
+</table>
+
