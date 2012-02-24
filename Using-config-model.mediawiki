@@ -29,7 +29,7 @@ To check your package run:
 
 You can upgrade your old files with:
 
- config-edit migrate dpkg
+ cme migrate dpkg
 
 If some warnings are still displayed, you can try this command to fix the warnings (but create a backup before as the automatic fixes may not be what you want):
 
