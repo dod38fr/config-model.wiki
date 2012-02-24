@@ -44,3 +44,14 @@ In the GUI, use menu:
 * File -> wizard to check for warnings (check the ''stop on warnings'' button)
 
 I agree that the GUI still needs some improvements (help is welcome there)
+
+=== Debian copyright file maintenance ===
+
+If you're interested only in checking or updating debian copyright file (i.e. ''debian/copyright'') for DEP-5 syntax, you can run:
+
+ cme check dpkg-copyright
+
+and to update the '''Format''' field to the official URL:
+
+ cme fix dpkg-copyright
+ 
