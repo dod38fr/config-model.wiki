@@ -23,6 +23,7 @@ Read more to learn about [[objectives and properties of Config-Model]]
 * [[Available models and backends]]
 * [[Config-Model design]]
 * [http://ddumont.wordpress.com/2011/02/12/fosdem-video-of-config-model-talks-are-available/ fosdem video about config-model]
+* [[Real life example]] some usages of Config::Model 
 
 ==Download==
 
