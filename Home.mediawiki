@@ -22,13 +22,17 @@ Read more to learn about [[objectives and properties of Config-Model]]
 ** [[Creating models just for upgrades]]
 * [[Available models and backends]]
 * [[Config-Model design]]
+* [http://search.cpan.org/dist/Config-Model/ Config::Model documentaion on CPAN]
+* [http://search.cpan.org/~ddumont/ Other Config::Model modules and extensions on CPAN]
 * [http://ddumont.wordpress.com/2011/02/12/fosdem-video-of-config-model-talks-are-available/ fosdem video about config-model]
 * [[Real life example]] some usages of Config::Model 
 
 ==Download==
 
 * Download Perl distribution from [http://search.cpan.org/~ddumont/ CPAN]
-* On Debian/Ubuntu, run 'aptitude install libconfig-model-perl'
+* On Debian/Ubuntu: 
+** run 'aptitude install libconfig-model-perl'
+** See also the [http://packages.debian.org/search?keywords=libconfig-model&searchon=names&suite=all&section=all available config-model packages on Debian]
 * On Mageia, run 'yum install perl-Config-Model'
 
 ==Contacts==
