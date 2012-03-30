@@ -25,7 +25,7 @@ Read more to learn about [[objectives and properties of Config-Model]]
 * [http://search.cpan.org/dist/Config-Model/ Config::Model documentaion on CPAN]
 * [http://search.cpan.org/~ddumont/ Other Config::Model modules and extensions on CPAN]
 * [http://ddumont.wordpress.com/2011/02/12/fosdem-video-of-config-model-talks-are-available/ fosdem video about config-model]
-* [[Real life example]] some usages of Config::Model 
+* [[Real life examples]] some usages of Config::Model 
 
 ==Installation==
 
