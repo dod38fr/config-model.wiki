@@ -3,71 +3,82 @@
 These editors are available for the following applications:
 <table>
   <tr>
-    <th>Application</th><th>module name</th><th>description</th><th>Status</th>
+    <th>Application</th><th>Perl distrib</th><th>Source</th><th>description</th><th>Status</th>
   </tr>
   <tr>
     <td> Xorg </td>
     <td> <a href="http://search.cpan.org/dist/Config-Model-Xorg/">config-model-xorg</a> </td>
+    <td> <a href="https://github.com/dod38fr/config-model/tree/master/config-model-xorg/">git</a></td>
 	<td> configuration model for Xorg. </td>
 	<td> Alpha. Lot of of items are still missing</td>
   </tr>
   <tr>
     <td> OpenSsh </td>
 	<td> <a href="http://search.cpan.org/dist/Config-Model-OpenSsh">config-model-openssh</a> </td>
+        <td><a href="https://github.com/dod38fr/config-model/tree/master/config-model-openssh">git</a></td>
 	<td>Configuration model and editor for ''sshd_config'' and ''ssh_config'' and ''~/.ssh/config'')</td>
 	<td>Released </td>
   </tr>
   <tr>
     <td> Kerberos </td>
-	<td> <a href="https://github.com/dod38fr/config-model-kerberos/">Config::Model::Krb5</a> </td>
+        <td>none</td>
+	<td> <a href="https://github.com/dod38fr/config-model-kerberos/">git</a> </td>
 	<td> Kerberos model (by Peter Knowles) </td>
 	<td> Orphaned - Looking for maintainer </td>
   </tr>
   <tr>
     <td> Approx </td>
-	<td> <a href="http://config-model.svn.sourceforge.net/viewvc/config-model/trunk/config-model-approx/"> Config::Model::Approx</a> </td>
+	<td> <a href="http://config-model.svn.sourceforge.net/viewvc/config-model/trunk/config-model-approx/"> config-model-approx</a> </td>
+        <td><a href="https://github.com/dod38fr/config-model/tree/master/config-model-approx">git</a></td>
 	<td> configuration model for approx. This model is used as a <a href="http://wiki.debian.org/PackageConfigUpgrade">proof of concept to integrate Config::Model into Debian package upgrade</a> </td>
 	<td> Released </td>
   </tr>
   <tr>
     <td> Nagios </td>
 	<td> Config::Model::Nagios </td>
+        <td></td>
 	<td> Nagios model (by Sébastien Aperghis Tramoni) </td>
 	<td> Under development </td>
   </tr>
   <tr>
     <td> PopularityContest </td>
 	<td> in Config::Model </td>
+        <td><a href="https://github.com/dod38fr/config-model/blob/master/config-model-core/lib/Config/Model/models/PopCon.pl">git</a></td>
 	<td> To edit /etc/popularity-contest.conf </td>
 	<td> Released  </td>
   </tr>
   <tr>
     <td> Dpkg Copyright (aka DEP-5) </td>
 	<td> in Config::Model </td>
+        <td><a href="https://github.com/dod38fr/config-model/tree/master/config-model-core/lib/Config/Model/models/Debian/Dpkg/Copyright">git</a></td>
 	<td> While packaging for Debian, edit debian/copyright </td>
 	<td> Beta  </td>
   </tr>
   <tr>
     <td> Dpkg Control </td>
 	<td> in Config::Model </td>
+        <td><a href="https://github.com/dod38fr/config-model/tree/master/config-model-core/lib/Config/Model/models/Debian/Dpkg/Control">git</a></td>
 	<td> While packaging for Debian, edit debian/control </td>
 	<td> Beta  </td>
   </tr>
   <tr>
     <td> Lcdproc </td>
 	<td> in Config::Model </td>
-	<td> To edit /etc/LCDd.conf </td>
+        <td>Generated with <a href="https://github.com/dod38fr/config-model/tree/master/config-model-core/examples/lcdproc">lcdproc model generator</a>. </td>
+	<td> To edit /etc/LCDd.conf  See also this <a href="http://ddumont.wordpress.com/2011/07/03/generate-a-configuration-editor-from-a-config-template-file-with-perl-lcdproc-example/">blog</a> </td>
 	<td> Beta  </td>
   </tr>
   <tr>
     <td> Fstab </td>
 	<td> in Config::Model </td>
+        <td><a href="https://github.com/dod38fr/config-model/tree/master/config-model-core/lib/Config/Model/models">git</a> </td>
 	<td> To edit ''/etc/fstab'' </td>
 	<td> Beta, lots of filesystems are missing  </td>
   </tr>
   <tr>
     <td> Config::Model </td>
 	<td> <a href="http://search.cpan.org/dist/Config-Model-Itself/"> config-model-itself</a> </td>
+        <td><a href="https://github.com/dod38fr/config-model/tree/master/config-model-itself">git</a></td>
 	<td> This one is a special case: it provides an editor to edit configuration ''model'' (not configuration data). This editor was used to create OpenSsh and PopCon models. </td>
 	<td> beta </td>
   </tr>
