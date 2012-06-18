@@ -19,7 +19,7 @@ These editors are available for the following applications:
   </tr>
   <tr>
     <td> Kerberos </td>
-	<td> <a href="hhttps://github.com/dod38fr/config-model-kerberos/">Config::Model::Krb5</a> </td>
+	<td> <a href="https://github.com/dod38fr/config-model-kerberos/">Config::Model::Krb5</a> </td>
 	<td> Kerberos model (by Peter Knowles) </td>
 	<td> Orphaned - Looking for maintainer </td>
   </tr>
