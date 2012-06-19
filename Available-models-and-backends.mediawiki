@@ -8,7 +8,7 @@ These editors are available for the following applications:
   <tr>
     <td> Xorg </td>
     <td> <a href="http://search.cpan.org/dist/Config-Model-Xorg/">config-model-xorg</a> </td>
-    <td> <a href="https://github.com/dod38fr/config-model/tree/master/config-model-xorg/">git</a></td>
+    <td> <a href="https://github.com/dod38fr/config-model-xorg/">git</a></td>
 	<td> configuration model for Xorg. </td>
 	<td> Alpha. Lot of of items are still missing</td>
   </tr>
@@ -28,7 +28,7 @@ These editors are available for the following applications:
   </tr>
   <tr>
     <td> Approx </td>
-	<td> <a href="http://config-model.svn.sourceforge.net/viewvc/config-model/trunk/config-model-approx/"> config-model-approx</a> </td>
+	<td> <a href="http://search.cpan.org/dist/Config-Model-Approx/">Config-Model-Approx</a> </td>
         <td><a href="https://github.com/dod38fr/config-model/tree/master/config-model-approx">git</a></td>
 	<td> configuration model for approx. This model is used as a <a href="http://wiki.debian.org/PackageConfigUpgrade">proof of concept to integrate Config::Model into Debian package upgrade</a> </td>
 	<td> Released </td>
