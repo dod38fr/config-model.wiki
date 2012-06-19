@@ -15,7 +15,7 @@ These editors are available for the following applications:
   <tr>
     <td> OpenSsh </td>
 	<td> <a href="http://search.cpan.org/dist/Config-Model-OpenSsh">config-model-openssh</a> </td>
-        <td><a href="https://github.com/dod38fr/config-model/tree/master/config-model-openssh">git</a></td>
+        <td><a href="https://github.com/dod38fr/config-model-openssh">git</a></td>
 	<td>Configuration model and editor for ''sshd_config'' and ''ssh_config'' and ''~/.ssh/config'')</td>
 	<td>Released </td>
   </tr>
