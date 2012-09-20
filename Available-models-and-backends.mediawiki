@@ -48,17 +48,10 @@ These editors are available for the following applications:
 	<td> Released  </td>
   </tr>
   <tr>
-    <td> Dpkg Copyright (aka DEP-5) </td>
-	<td> in Config::Model </td>
-        <td><a href="https://github.com/dod38fr/config-model/tree/master/config-model-core/lib/Config/Model/models/Debian/Dpkg/Copyright">git</a></td>
-	<td> While packaging for Debian, edit debian/copyright </td>
-	<td> Beta  </td>
-  </tr>
-  <tr>
-    <td> Dpkg Control </td>
-	<td> in Config::Model </td>
-        <td><a href="https://github.com/dod38fr/config-model/tree/master/config-model-core/lib/Config/Model/models/Debian/Dpkg/Control">git</a></td>
-	<td> While packaging for Debian, edit debian/control </td>
+    <td> Dpkg files, including control and copyright (aka DEP-5) </td>
+	<td> in Config::Model::Dpkg </td>
+        <td><a href="http://anonscm.debian.org/gitweb/?p=pkg-perl/packages/libconfig-model-dpkg-perl.git">git</a></td>
+	<td> While packaging for Debian, edit (most of) debian/* </td>
 	<td> Beta  </td>
   </tr>
   <tr>
