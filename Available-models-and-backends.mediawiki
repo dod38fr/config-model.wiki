@@ -123,12 +123,12 @@ These editors are available for the following applications:
   </tr>
   <tr>
     <td> Dpkg control syntax </td>
-	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/Backend/Debian/Dpkg/Control.pm"> Config::Model::Backend::Debian::Dpkg::Control</a> </td>
+	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/Backend/Dpkg/Control.pm"> Config::Model::Backend::Dpkg::Control</a> </td>
 	<td> no</td>
   </tr>
   <tr>
     <td> Dpkg copyright syntax </td>
-	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/Backend/Debian/Dpkg/Copyright.pm"> Config::Model::Backend::Debian::Dpkg::Copyright</a> </td>
+	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/Backend/Dpkg/Copyright.pm"> Config::Model::Backend::Dpkg::Copyright</a> </td>
 	<td> no</td>
   </tr>
   <tr>
