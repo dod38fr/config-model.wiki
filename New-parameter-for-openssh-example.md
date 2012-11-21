@@ -54,6 +54,42 @@ and click on the big green arrow. This will insert the new "ControlPersist" elem
 
 ![config-model-edit start](images/ssh-cp-edit.png)
 
+The red cross means that some mandatory parameter must be filled. Use the drop down menu to set type to "[leaf](http://search.cpan.org/dist/Config-Model/lib/Config/Model/Manual/ModelCreationIntroduction.pod#Simple_leaf_elements)":
+
+![config-model-edit start](images/ssh-cp-type.png)
+
+Setting type to "leaf" will bring another mandatory parameter: "value_type". To go on, one must read ssh_config documentation to find the best fit for "ControlPersist" parameter. In this case, "ControlPersist" can be "yes", "no" or a time (integer). So the value type must be set to "uniline". We'll see how to specify some sanity check later for this value.
+
+Now, let's set up some documentation for the end user, i.e. set up the summary and description parameter so the configuration editor for ssh_config you're modifying will provide some online help for the new "ControlPersist" parameter.
+
+* right click on ControlPersist's "summary"
+* write some text in "Value" field on the right
+* click on "Store"
+
+![config-model-edit start](images/ssh-cp-summary.png)
+
+Then let's provide more detailed documentation. The easiest way is to cut'n'paste the man page into the GUI:
+* run `man -E ascii ssh_config` (The -E option avoids needlessly embedding UTF-8 characters)
+* search "ControlPersist" parameter
+* cut the text from the man page 
+* paste it (middle click) right on ControlPersist's "description" on the left side of the window  
+* right click on "description" to plish the text
+* click on "cleanup" to remove extra white space
+* Optionaly, click on "external editor" to perform further editing
+* click on "store"
+
+Now let's save the new model with the menu File&rarr;save and test it with Model&rarr;test:
+
+![config-model-edit start](images/ssh-cp-test.png)
+
+TODO:
+add sanity checks
+
+
+
+
+
+
 
 
 
