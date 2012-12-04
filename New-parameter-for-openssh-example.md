@@ -8,9 +8,11 @@ Let's see how can this be fixed.
 
 ## get the source Luke
 
-First get the source code for the model. The easiest way is to clone the git repository:
+First get the source code for the model. The easiest way is to fork the git repository on github.
+The repository to fork is mentioned in Config::Model::OpenSsh man page. Once forked, you will have
+to clone it on your machine:
 
-	git clone git://github.com/dod38fr/config-model-openssh.git
+	git clone git://github.com/your-login/config-model-openssh.git
 
 ## install required tools
 
@@ -30,9 +32,11 @@ You should get this window:
 
 ![config-model-edit start](images/ssh-start.png)
 
-Click on the [+] box besides `class` to get the list of configuratin class provided with OpenSsh model:
+Click on the [+] box besides `class` to get the list of configuration classes provided with OpenSsh model:
 
 ![config-model-edit start](images/ssh-classes.png)
+
+## Search for sibling of ControlPersist
 
 This still does not tell us where to put the new parameters. Since the new parameter is listed in the man pages right after `ControlPath`, the best is to place the new `ControlPersist` parameter right after `ControlPath`.
 
@@ -40,7 +44,9 @@ Let's search for `ControlPath` in the GUI. Use menu Edit&rarr;Find and type "Con
 
 ![config-model-edit start](images/ssh-find.png)
 
-Click on "next" and you will land in the description field of the "ControlMaster" parameter. Why ? Because its description mentions ControlPath. 
+Click on "next" and you will land in the description field of the "ControlMaster" parameter. Why ? Because its description mentions ControlPath.
+
+## Create ControlPersist element
 
 Now, use the scroller on the left to go to the "element" parent node and right click on it. You will get on the right of the window a widget to edit the content of "element" so you can add "ControlPersist":
 
@@ -58,7 +64,7 @@ The red cross means that some mandatory parameter must be filled. Use the drop d
 
 ![config-model-edit start](images/ssh-cp-type.png)
 
-Setting type to "leaf" will bring another mandatory parameter: "value_type". To go on, one must read ssh_config documentation to find the best fit for "ControlPersist" parameter. In this case, "ControlPersist" can be "yes", "no" or a time (integer). So the value type must be set to "uniline". We'll see how to specify some sanity check later for this value.
+Setting type to "leaf" will bring another mandatory parameter: "value_type". To go on, one must read [ssh_config documentation](http://www.openbsd.org/cgi-bin/man.cgi?query=ssh_config&sektion=5) to find the best fit for "ControlPersist" parameter. In this case, "ControlPersist" can be "yes", "no" or a time (integer). So the value type must be set to "uniline". We'll see how to specify some sanity check later for this value.
 
 Now, let's set up some documentation for the end user, i.e. set up the summary and description parameter so the configuration editor for ssh_config you're modifying will provide some online help for the new "ControlPersist" parameter.
 
@@ -78,15 +84,49 @@ Then let's provide more detailed documentation. The easiest way is to cut'n'past
 * Optionaly, click on "external editor" to perform further editing
 * click on "store"
 
-Now let's save the new model with the menu File&rarr;save and test it with Model&rarr;test:
+## View the updated GUI
+
+You can also directly view the ssh_config GUI with the new parameter you entered with with Model&rarr;test:
 
 ![config-model-edit start](images/ssh-cp-test.png)
 
-TODO:
-add sanity checks
+## Save and test the modified model
+
+Now let's save and quit the new model with the menu File&rarr;quit.
+
+To really make sure that nothing is broken, you should run the non-regression tests with the prove
+command:
+
+	$ prove -l t
+	t/augeas_match.t ....... ok   
+	t/augeas_sshd.t ........ ok   
+	t/custom_sshd.t ........ ok   
+	t/custom_sshd_match.t .. ok   
+	t/model_tests.t ........ 1/? Element 'AuthorizedKeysFile2' of node 'Sshd' is deprecated
+	Unhandled type: GLOB at /usr/share/perl5/Devel/Cycle.pm line 107.
+	t/model_tests.t ........ ok    
+	t/pod.t ................ ok     
+	t/ssh_config.t ......... ok     
+	All tests successful.
+	Files=7, Tests=70,  9 wallclock secs ( 0.07 usr  0.01 sys +  7.16 cusr  0.28 csys =  7.52 CPU)
+	Result: PASS
+
+The few warnings are normal and are part of the tests.
+
+And you're done. Once the test run, you can send your work with git push on your repository and send a pull request.
+
+## Option: add sanity check to validate ControlPersist content
+
+We've seen above that "ControlPersist" legal value are rather peculiar: it's a mix of boolean ("yes" or "no") and integer. Here's a way to make cme check this value. We'll set it up so an error is raised if the 
+value does not match what is expected:
+
+* Go back to editing the "ControlPersist" parameter in ssh model.
+* Make sure that Options->experience is set to master
+* right click the *match* parameter
+* enter and store `^(?i)yes|no|\d+$` in the value box. This regular expression will return false if ControlPersist value is not legal. See perl regular expression documentation for more details.
 
 
-
+![config-model-edit start](images/ssh-cp-check.png)
 
 
 
