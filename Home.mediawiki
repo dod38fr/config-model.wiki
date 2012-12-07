@@ -21,7 +21,7 @@ Read more to learn about [[objectives and properties of Config-Model]]
 ** [[Creating models]]
 ** [[Creating models just for upgrades]]
 * Maintenance
-** Fixing a model: [[new parameter for OpenSsh example]]
+** [[How to add a new parameter to an existing model]]
 * [[Available models and backends]]
 * [[Config-Model design]]
 * [http://search.cpan.org/dist/Config-Model/ Config::Model documentation on CPAN]
