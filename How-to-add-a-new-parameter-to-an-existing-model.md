@@ -1,4 +1,6 @@
-# Maintenance example: how to add a new parameter to OpenSsh model
+## Introduction
+
+This page explains with an example how to improve an existing model. The techniques shown is this example can be applied to most configuration models. 
 
 ## What's wrong with OpenSsh model ?
 
