@@ -54,4 +54,4 @@ If you're interested only in checking or updating debian copyright file (i.e. ''
 and to update the '''Format''' field to the official URL:
 
  cme fix dpkg-copyright
- 
+
