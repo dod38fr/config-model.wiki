@@ -56,8 +56,8 @@ These editors are available for the following applications:
   </tr>
   <tr>
     <td> Lcdproc </td>
-	<td> in Config::Model </td>
-        <td>Generated with <a href="https://github.com/dod38fr/config-model/tree/master/config-model-core/examples/lcdproc">lcdproc model generator</a>. </td>
+	<td> in <a href="http://search.cpan.org/dist/Config-Model-LcdProc/">Config::Model::LcdProc</a> </td>
+        <td>Generated with <a href="https://github.com/dod38fr/config-model-lcdproc/blob/master/examples/lcdproc/lcdconf2model.pl">lcdproc model generator</a>. </td>
 	<td> To edit /etc/LCDd.conf  See also this <a href="http://ddumont.wordpress.com/2011/07/03/generate-a-configuration-editor-from-a-config-template-file-with-perl-lcdproc-example/">blog</a> </td>
 	<td> Beta  </td>
   </tr>
