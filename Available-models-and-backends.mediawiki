@@ -142,6 +142,11 @@ These editors are available for the following applications:
 	<td> no</td>
   </tr>
   <tr>
+    <td> JSON </td>
+	<td> Provided by <a href="https://metacpan.org/pod/Config::Model::Backend::Json</a> </td>
+	<td> no</td>
+  </tr>
+  <tr>
     <td> OpenSsh </td>
 	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model-OpenSsh/"> Config::Model::Backend::OpenSsh::Sshd and Config::Model::Backend::OpenSsh::Ssh</a> </td>
 	<td> yes</td>
