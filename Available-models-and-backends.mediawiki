@@ -143,7 +143,7 @@ These editors are available for the following applications:
   </tr>
   <tr>
     <td> JSON </td>
-	<td> Provided by <a href="https://metacpan.org/pod/Config::Model::Backend::Json</a> </td>
+	<td> Provided by <a href="https://metacpan.org/pod/Config::Model::Backend::Json">Config::Model::Backend::Json</a> </td>
 	<td> no</td>
   </tr>
   <tr>
