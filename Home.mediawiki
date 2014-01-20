@@ -16,6 +16,8 @@ Read more to learn about [[objectives and properties of Config-Model]]
 
 ==Documentation==
 
+* Managing configuration with tools based on Config::Model
+** [[LcdProc]]
 * Getting started:
 ** [[Using Config-Model]]
 ** [[Creating models]]
