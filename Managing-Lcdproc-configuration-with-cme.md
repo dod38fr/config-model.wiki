@@ -31,7 +31,7 @@ check done
 ```
 ### Checking configuration the first time
 
-`LCDd.conf` delivered with `lcdproc` provides configuration for *all* available drivers. Since only one driver is enabled in your configuration (most of the time), most of these configurations are considered valid by `cme`. So `cme` will complain:
+`LCDd.conf` delivered with `lcdproc` provides a configuration for *all* available drivers. `cme` will consider valid only the configuration enabled in `server` section. So `cme` will complain about the file provided by `lcdproc`:
 
 ```
 $ sudo cme check lcdproc
@@ -50,7 +50,7 @@ $wrong data = {
               };
 ```
 
-The solution is to use `-force` option so these configuration for unused driver is ignored:
+The solution is to use `-force` option so the configuration for unused driver is ignored:
 ```
 $ sudo cme check lcdproc -force
 loading data
@@ -60,7 +60,7 @@ check done
 
 ### How to fix the configuration issues
 
-`cme` provides a way to fix your configuration file: `sudo cme fix lcdproc -force`.
+To avoid using `-force`, you can choose to edit `LCDd.conf` and remove the unused configuration. Or you can run `sudo cme fix lcdproc -force`.
 
 Then, a check will succeed without `-force` option:
 ```
