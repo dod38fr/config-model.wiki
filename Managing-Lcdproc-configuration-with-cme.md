@@ -73,6 +73,21 @@ check done
 
 ## Graphical interface
 
+Once you run `sudo cme edit lcdproc -force` (`-force` option may not be needed), you will see a window like:
+
+![TkUI main screenshot](images/lcdproc-main.png)
+
+The green arrow means that the value is different from the default value. For instance Driver  
+is set to `curses`. This screen shot was taken after loading the configuration file provided by lcdproc 0.5.4 where Driver is indeed set to `curses`.
+
+This driver is probably not what you need. The first thing to do is:
+* right-click on Driver
+* set the driver you need (e.g `imon`)
+* click on store
+* note that the `curses` line at the bottom of the left window was replaced by `imon`
+
+![TkUI main screenshot](images/lcdproc-imon.png)
+
 ## Term interface
 
 ## common tasks with the command line
