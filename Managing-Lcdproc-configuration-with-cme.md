@@ -142,4 +142,20 @@ For more details, see the documentation on [available commands](http://search.cp
 
 ## common tasks with the command line
 
+### modification
 
+You can use the `modify` subcommand of `cme` to perform a similar task on the
+command line:
+
+	cme modify lcdproc -force server Driver=imon - imon Device=/dev/lcd1
+
+The command used after the `-force` option follow the syntax described in
+Config::Model::Loader documentation.
+
+### simple check
+
+
+You can use the `check` subcommand of `cme` to check the validity of
+`/etc/LCDd.conf`:
+
+	cme check lcdproc
