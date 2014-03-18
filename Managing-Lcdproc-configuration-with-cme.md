@@ -105,6 +105,41 @@ clicking on File->save menu.
 
 ## Term interface
 
+If you have trouble running the graphical interface, you can fallback on
+a shell like interface by running `cme edit` command with `-ui shell` option:
+
+	$ cme edit lcdproc -force -ui shell
+	 >:$ ls
+	server  curses  menu
+	 >:$ ll
+	name         value        type         comment
+	server       <LCDd::server> node
+	curses       <LCDd::curses> node
+	menu         <LCDd::menu> node
+
+	 >:$ cd server
+	 >: server $ ls
+	AutoRotate  Backlight  Bind  Driver  DriverPath  Foreground  GoodBye  Heartbeat  Hello  NextScreenKey  Port  PrevScreenKey  ReportLevel  ReportToSyslog  ScrollDownKey  ScrollUpKey  ServerScreen  TitleSpeed  ToggleRotateKey  User  WaitTime
+	 >: server $ ll Driver
+	name         value        type         comment
+	Driver       curses       enum         choice: bayrad CFontz CFontzPacket curses CwLnx ea65 EyeboxOne g15 glcd glcdlib glk hd44780 icp_a106 imon imonlcd IOWarrior irman joy lb216 lcdm001 lcterm lirc lis MD8800 mdm166a ms6931 mtc_s16209x MtxOrb mx5000 NoritakeVFD picolcd pyramid sdeclcd sed1330 sed1520 serialPOS serialVFD shuttleVFD sli stv5730 svga t6963 text tyan ula200 vlsys_m428 xosd
+	 >: server $ set Driver=imon
+	 >: server $ cd -
+	 >:$ cd imon
+	 >: imon $ ls
+	CharMap  Device  Size
+	 >: imon $ ll Device
+	name         value        type         comment
+	Device       /dev/lcd0    uniline
+
+	 >: imon $ set Device=/dev/lcd1
+	 >: imon $ ll Device
+	name         value        type         comment
+	Device       /dev/lcd1    uniline
+	 >: imon $ exit
+
+For more details, see the documentation on [available commands](http://search.cpan.org/perldoc?Config%3A%3AModel%3A%3ASimpleUI#USER_COMMAND_SYNTAX)
+
 ## common tasks with the command line
 
 
