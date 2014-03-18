@@ -86,7 +86,22 @@ This driver is probably not what you need. The first thing to do is:
 * click on store
 * note that the `curses` line at the bottom of the left window was replaced by `imon`
 
-![TkUI main screenshot](images/lcdproc-imon.png)
+![open server](images/lcdproc-imon.png)
+
+Continuing with `imon` example, you can now close the `server` entry
+(to make room) by clicking on `-` left of `server` and open the `imon`
+configuration by clicking on the '+` left of imon:
+
+![open imon](images/lcdproc-imon-edit.png)
+
+You'll probably need to change imon device file:
+
+* right click on `Device`
+* change the device file value
+* store the value
+
+Once, this is done, you need to save the changes to the configuration by
+clicking on File->save menu.
 
 ## Term interface
 
