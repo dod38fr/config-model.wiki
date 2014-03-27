@@ -55,3 +55,4 @@ and to update the '''Format''' field to the official URL:
 
  cme fix dpkg-copyright
 
+See also <a href="http://manpages.debian.org/cgi-bin/man.cgi?query=Config%3A%3AModel%3A%3ADpkg&apropos=0&sektion=0&manpath=Debian+unstable+sid&format=html&locale=en">Config::Model::Dpkg</a> page on Debian.
