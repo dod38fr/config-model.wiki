@@ -55,9 +55,9 @@ and to update the '''Format''' field to the official URL:
 
  cme fix dpkg-copyright
 
-=== Example for mass update of Debian control files ===
+=== Example for update of Debian control files with 'cme modify' ===
 
-modify a value with the command line:
+Modify a value with the command line:
 
   cme modify dpkg-copyright ~~ 'Comment="Modified with cme"'
 
