@@ -22,6 +22,8 @@ Read more to learn about [[objectives and properties of Config-Model]]
 ** [[Using Config-Model]]
 ** [[Creating models]]
 ** [[Creating models just for upgrades]]
+** [http://connect.ed-diamond.com/GNU-Linux-Magazine/GLMF-117/Config-Model-Creer-un-editeur-graphique-de-configuration-avec-Perl-1ere-partie Créer un éditeur graphique de configuration avec Perl (1ère partie)] How OpenSsh model was created - part 1 (French)
+** [http://connect.ed-diamond.com/GNU-Linux-Magazine/GLMF-119/Config-Model-Creer-un-editeur-graphique-de-configuration-avec-Perl-2e-partie Créer un éditeur graphique de configuration avec Perl (2e partie)] How OpenSsh model was created - part 2 (French)
 * Usage
 ** [http://ddumont.wordpress.com/2011/04/08/configuration-doc-generation-with-configmodel/ Configuration doc generation with Config::Model]
 * Advanced
