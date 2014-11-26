@@ -42,16 +42,16 @@ These editors are available for the following applications:
   </tr>
   <tr>
     <td> Dpkg files, including control and copyright (aka DEP-5) </td>
-	<td> in Config::Model::Dpkg </td>
+	<td>On available on Debian or Ubuntu in <a href="http://packages.qa.debian.org/libc/libconfig-model-dpkg-perl.html>libconfig-model-dpkg-perl</a> package</td>
         <td><a href="http://anonscm.debian.org/gitweb/?p=pkg-perl/packages/libconfig-model-dpkg-perl.git">git</a></td>
-	<td> While packaging for Debian, edit (most of) debian/* </td>
-	<td> Beta  </td>
+	<td> While packaging for Debian, check, fix or edit (most of) debian/* </td>
+	<td> Released  </td>
   </tr>
   <tr>
     <td> Lcdproc </td>
 	<td> in <a href="http://search.cpan.org/dist/Config-Model-LcdProc/">Config::Model::LcdProc</a> </td>
         <td>Generated with <a href="https://github.com/dod38fr/config-model-lcdproc/blob/master/examples/lcdproc/lcdconf2model.pl">lcdproc model generator</a>. </td>
-	<td> To edit /etc/LCDd.conf  See also this <a href="http://ddumont.wordpress.com/2011/07/03/generate-a-configuration-editor-from-a-config-template-file-with-perl-lcdproc-example/">blog</a> </td>
+	<td> To edit /etc/LCDd.conf  See also this <a href="http://ddumont.wordpress.com/2011/07/03/generate-a-configuration-editor-from-a-config-template-file-with-perl-lcdproc-example/">blog</a>. Also used to <a href="https://wiki.debian.org/PackageConfigUpgrade">upgrade configuration during package upgrade</a> </td>
 	<td> Beta  </td>
   </tr>
   <tr>
