@@ -34,13 +34,6 @@ These editors are available for the following applications:
 	<td> Released </td>
   </tr>
   <tr>
-    <td> Nagios </td>
-	<td> Config::Model::Nagios </td>
-        <td></td>
-	<td> Nagios model (by Sébastien Aperghis Tramoni) </td>
-	<td> Under development </td>
-  </tr>
-  <tr>
     <td> PopularityContest </td>
 	<td> in Config::Model </td>
         <td><a href="https://github.com/dod38fr/config-model/blob/master/config-model-core/lib/Config/Model/models/PopCon.pl">git</a></td>
