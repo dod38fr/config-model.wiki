@@ -97,12 +97,13 @@ ForwardX11Trusted 0            boolean
  >: Host:gandalf $ changes
 Host:gandalf ForwardX11Trusted: '1' -> '0'
  >: Host:gandalf $ quit
- ```
  
  Changes applied to ssh configuration:
  - Host:gandalf ForwardX11Trusted: '1' -> '0'
  
  write back data before exit ? (Y/n)y
+$
+```
 
 
 For more details, see the documentation on [available commands](http://search.cpan.org/perldoc?Config%3A%3AModel%3A%3ASimpleUI#USER_COMMAND_SYNTAX)
