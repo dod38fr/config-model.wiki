@@ -2,7 +2,7 @@
 
 Config::Model provides a model of Debian source package. This model is still incomplete but it already provide checks for several files including control and copyright file.
 
-To check your package run:
+To check your package run the following command in the package source directory:
 
  cme check dpkg
 

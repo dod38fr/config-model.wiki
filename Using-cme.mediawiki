@@ -64,7 +64,7 @@ To get the list of available cme commands, type:
 To get more help on each command, you can run ```cme help <subcmd>```. For instance:
 
  $ cme help fix
- cme fix [long options...] [application] [file | ~~ ]
+ cme fix [long options...] [application] [ file ]
  
  Checks the content of the configuration file of an application (and
  show warnings if needed), update deprecated parameters (old value are
@@ -78,3 +78,10 @@ To get more help on each command, you can run ```cme help <subcmd>```. For insta
          --filter STR            pattern to select the element name to be fixed
  [...snip...]
 
+== Available system applications ==
+
+* Lcdproc: [[Managing-Lcdproc-configuration-with-cme]]
+
+== Available user applications ==
+
+* Ssh: [[Managing-ssh]]

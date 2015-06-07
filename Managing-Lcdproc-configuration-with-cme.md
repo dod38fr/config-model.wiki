@@ -1,9 +1,13 @@
+# Managing Lcdproc configuration with cme
+
+This page explains how to use cme to manage lcdproc configuration file `/etc/LCDd.conf`.
+
 ## Installation
 ### Debian/Ubuntu
 
 On Debian/Ubuntu:
 
-    apt-get install libconfig-model-lcdproc-perl
+    apt-get install cme libconfig-model-lcdproc-perl
 
 To get the optional graphical interface, add:
 
@@ -13,6 +17,7 @@ To get the optional graphical interface, add:
 
 Run
 
+    cpanm App::Cme
     cpanm Config::Model::LcdProc
     cpanm Config::Model::TkUI
 
