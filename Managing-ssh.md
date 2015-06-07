@@ -115,12 +115,13 @@ For more details, see the documentation on [available commands](http://search.cp
 You can use the `modify` subcommand of `cme` to perform a similar task on the
 command line:
 
- $ cme modify ssh  Host:gandalf  ForwardX11Trusted=0
- cme: using Ssh model
- 
- Changes applied to ssh configuration:
- - Host:gandalf ForwardX11Trusted: '1' -> '0'
+```
+$ cme modify ssh  Host:gandalf  ForwardX11Trusted=0
+cme: using Ssh model
 
+Changes applied to ssh configuration:
+- Host:gandalf ForwardX11Trusted: '1' -> '0'
+```
 
 The command used after `ssh` follows the syntax described in Config::Model::Loader documentation.
 
