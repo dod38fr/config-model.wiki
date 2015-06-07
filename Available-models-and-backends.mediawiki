@@ -95,6 +95,8 @@ These editors are available for the following applications:
 
 ==Available backend==
 
+Comment supported means that comments in configuration files are preserved and shown in the GUI as annotations. Otherwise, comments are discarded.
+
 <table>
   <tr>
     <th> '''Backend''' </th><th> '''Module''' </th><th> '''Comment support'''</th>
