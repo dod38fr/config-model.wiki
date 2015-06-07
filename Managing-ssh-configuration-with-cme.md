@@ -1,4 +1,3 @@
-# Managing ssh configuration with cme
 
 This page explains how to use cme to manage ssh user configuration. E.g.
 the file `~/.ssh/config`.
