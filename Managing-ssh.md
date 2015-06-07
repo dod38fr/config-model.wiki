@@ -75,28 +75,29 @@ clicking on File->save menu.
 If you have trouble running the graphical interface, you can fallback on
 a shell like interface by running `cme shell ssh` command:
 
- $ cme shell ssh
- cme: using Ssh model
-  >:$ cd Host:gandalf
-  >: Host:gandalf $ ll Forward*
- name         value        type         comment
- ForwardAgent 1            boolean
- ForwardX11   1            boolean
- ForwardX11Timeout [undef]      uniline
- ForwardX11Trusted 1            boolean
- 
-  >: Host:gandalf $ set ForwardX11Trusted=0
-  >: Host:gandalf $ ll Forward*
- name         value        type         comment
- ForwardAgent 1            boolean
- ForwardX11   1            boolean
- ForwardX11Timeout [undef]      uniline
- ForwardX11Trusted 0            boolean
- 
-  >: Host:gandalf $ changes
- Host:gandalf ForwardX11Trusted: '1' -> '0'
-  >: Host:gandalf $ quit
- 
+```
+$ cme shell ssh
+cme: using Ssh model
+ >:$ cd Host:gandalf
+ >: Host:gandalf $ ll Forward*
+name         value        type         comment
+ForwardAgent 1            boolean
+ForwardX11   1            boolean
+ForwardX11Timeout [undef]      uniline
+ForwardX11Trusted 1            boolean
+
+ >: Host:gandalf $ set ForwardX11Trusted=0
+ >: Host:gandalf $ ll Forward*
+name         value        type         comment
+ForwardAgent 1            boolean
+ForwardX11   1            boolean
+ForwardX11Timeout [undef]      uniline
+ForwardX11Trusted 0            boolean
+
+ >: Host:gandalf $ changes
+Host:gandalf ForwardX11Trusted: '1' -> '0'
+ >: Host:gandalf $ quit
+ ```
  
  Changes applied to ssh configuration:
  - Host:gandalf ForwardX11Trusted: '1' -> '0'
