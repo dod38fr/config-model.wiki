@@ -84,4 +84,4 @@ To get more help on each command, you can run ```cme help <subcmd>```. For insta
 
 == Available user applications ==
 
-* Ssh: [[Managing-ssh]]
+* Ssh: [[Managing-ssh-configuration-with-cme]]
