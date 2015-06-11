@@ -1,6 +1,5 @@
 
-This page explains how to use cme to manage ssh user configuration. E.g.
-the file `~/.ssh/config`.
+This page explains how to use [cme]( http://search.cpan.org/dist/App-Cme/bin/cme) to manage ssh user configuration. E.g. the file `~/.ssh/config`. More details on cme and its GUI are given in this [page](../Using cme).
 
 ## Installation
 ### Debian/Ubuntu
