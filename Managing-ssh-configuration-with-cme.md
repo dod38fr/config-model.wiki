@@ -109,6 +109,27 @@ For more details, see the documentation on [available commands](http://search.cp
 
 ## common tasks with cme command line
 
+### Upgrade your ssh configuration
+
+You can migrate your old ssh configuration file (```~/.ssh/config```) with the following command:
+```
+cme migrate ssh
+```
+
+Note: migration is quite simple: drop old parameters that are now ignored by ssh (e.g. 
+[```UseRsh```](http://search.cpan.org/dist/Config-Model-OpenSsh/lib/Config/Model/models/Ssh/HostElement.pod#UseRsh)
+and [```FallBackToRsh```](http://search.cpan.org/dist/Config-Model-OpenSsh/lib/Config/Model/models/Ssh/HostElement.pod#FallBackToRsh``` ).
+
+### Upgrade your sshd configuration
+
+You can migrate your old sshd configuration file (```/etc/ssh/sshd_config```) with the following command:
+```
+sudo cme migrate sshd
+```
+This command migrates
+* ```AuthorizedKeysFile2``` values in [```AuthorizedKeysFile```](http://search.cpan.org/dist/Config-Model-OpenSsh/lib/Config/Model/models/Sshd/MatchElement.pod#AuthorizedKeysFile2)
+* ```KeepAlive``` value in [```TCPKeepAlive```](http://search.cpan.org/dist/Config-Model-OpenSsh/lib/Config/Model/models/Sshd.pod#TCPKeepAlive)
+
 ### modification of configuration 
 
 You can use the `modify` subcommand of `cme` to perform a similar task on the
