@@ -20,7 +20,8 @@ Run
     cpanm Config::Model::OpenSsh
     cpanm Config::Model::TkUI
 
-## Checking your configuration
+## Usage
+### Checking your configuration
 
 Simply run `cme check ssh`:
 ```
@@ -44,7 +45,7 @@ check done
 
 The `edit` `modify` and `shell` commands described below can be applied the same way to `system-ssh`.
 
-## Editing your configuration with a graphical interface
+### Editing your configuration with a graphical interface
 
 Once you run `cme edit ssh`, you will see a window like:
 
@@ -68,9 +69,9 @@ To change a value (e.g. `ForwardX11Trusted`), you can:
 Once, this is done, you need to save the changes to the configuration by
 clicking on File->save menu.
 
-## Terminal interface
+### Edit configuration with a shell like interface
 
-If you have trouble running the graphical interface, you can fallback on
+If you have trouble running the graphical interface, you can use 
 a shell like interface by running `cme shell ssh` command:
 
 ```
@@ -106,9 +107,9 @@ $
 
 For more details, see the documentation on [available commands](http://search.cpan.org/perldoc?Config%3A%3AModel%3A%3ASimpleUI#USER_COMMAND_SYNTAX)
 
-## common tasks with the command line
+## common tasks with cme command line
 
-### modification
+### modification of configuration 
 
 You can use the `modify` subcommand of `cme` to perform a similar task on the
 command line:
