@@ -108,7 +108,7 @@ You'll probably need to change imon device file:
 Once, this is done, you need to save the changes to the configuration by
 clicking on File->save menu.
 
-## Sheel interface
+## Shell interface
 
 If you have trouble running the graphical interface, you can use
 a shell like interface by running `cme edit` command with `-ui shell` option:
