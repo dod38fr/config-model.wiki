@@ -1,4 +1,4 @@
-== Managing Debian package files with cme ==
+## Managing Debian package files with cme
 
 Config::Model provides a model of Debian source package. This model is
 still incomplete but it already provide checks for several files
@@ -7,102 +7,96 @@ including control and copyright file.
 To check your package run the following command in the package source
 directory:
 
-cme check dpkg
+    cme check dpkg
 
 You can upgrade your old files with:
 
-cme migrate dpkg
+    cme migrate dpkg
 
 If some warnings are still displayed, you can try this command to fix
 the warnings (but create a backup before as the automatic fixes may not
 be what you want):
 
-cme fix dpkg
+    cme fix dpkg
 
 If you want an interactive way to edit or fix your files, run:
 
-cme edit dpkg
+    cme edit dpkg
 
 You will get a GUI like:
 
-[[File:image/cme-dpkg-001.png]]
+![cme-dpkg-001](File:image/cme-dpkg-001.png)
 
-In the GUI, use menu: \* File -\> check to check for errors \* File -\>
-wizard to check for warnings (check the ''stop on warnings'' button)
+In the GUI, use menu:
+* "File -> check" to check for errors
+* "File -> wizard" to check for warnings (check the ''stop on warnings'' button)
 
-I agree that the GUI still needs some improvements (help is welcome
-there)
+I agree that the GUI still needs some improvements (help is welcome there)
 
-=== Debian copyright file maintenance ===
+### Debian copyright file maintenance
 
 If you're interested only in checking or updating debian copyright file
-(i.e. ''debian/copyright'') for DEP-5 syntax, you can run:
+(i.e. `debian/copyright`) for DEP-5 syntax, you can run:
 
-cme check dpkg-copyright
+    cme check dpkg-copyright
 
-and to update the '''Format''' field to the official URL:
+and to update the `Format` field to the official URL:
 
-cme fix dpkg-copyright
+    cme fix dpkg-copyright
 
 When package is upgraded, you need also to update the content of the
 copyright file:
 
-cme update dpkg-copyright
+    cme update dpkg-copyright
 
-=== Example for update of Debian control files with 'cme modify' ===
+### Example for update of Debian control files with 'cme modify'
 
 Modify a value with the command line:
 
-cme modify dpkg-copyright \~\~ 'Comment="Modified with cme"'
+    cme modify dpkg-copyright ~~ 'Comment="Modified with cme"'
 
 Or apply more systematic changes. This example updates copyright years
-for all "Files" entries in "debian/copyright":
+for all `Files` entries in `debian/copyright`:
 
-cme modify dpkg-copyright \~\~ 'Files:\~/./ Copyright=\~"s/2013/2014/"'
+    cme modify dpkg-copyright ~~ 'Files:~/./ Copyright=~"s/2013/2014/"'
 
 remove an uploader from control files
 
-cme modify dpkg control source Uploaders:-\~/johndoe/
+    cme modify dpkg control source Uploaders:-~/johndoe/
 
 or
 
-cme modify dpkg-control \~\~ source Uploaders:-\~/dod/
+    cme modify dpkg-control ~~ source Uploaders:-~/dod/
 
 If you want to remove a guy named Ian, you'll have to be a little more
 specific to avoid removing all debian developers:
 
-cme modify dpkg-control \~\~ source Uploaders:-="Ian
-Smith<iansmith@debian.org>"
+    cme modify dpkg-control ~~ source Uploaders:-="Ian Smith<iansmith@debian.org>"
 
 add a new uploader. The quotes are required otherwise bash will
 complain. These 2 commands give the same results:
 
-cme modify dpkg-control \~\~ 'source Uploaders:\<"John
-Doe<johndoe@foo.com>"' cme modify dpkg-control \~\~ 'source
-Uploaders:.push("John Doe<johndoe@foo.com>")'
+    cme modify dpkg-control ~~ 'source Uploaders:<"John Doe<johndoe@foo.com>"'
+    cme modify dpkg-control ~~ 'source Uploaders:.push("John Doe<johndoe@foo.com>")'
 
 Add an uploader to a sorted list of Uploaders (yes, insort, with a 'o',
 not "insert" with a 'e'):
 
-cme modify dpkg-control \~\~ 'source Uploaders:.insort("John
-Doe<johndoe@foo.com>")'
+    cme modify dpkg-control ~~ 'source Uploaders:.insort("John Doe<johndoe@foo.com>")'
 
 The above command make sense only if the list is sorted. Let's sort the
 list of uploaders:
 
-cme modify dpkg-control \~\~ 'source Uploaders:@' cme modify
-dpkg-control \~\~ 'source Uploaders:.sort'
+    cme modify dpkg-control ~~ 'source Uploaders:@'
+    cme modify dpkg-control ~~ 'source Uploaders:.sort'
 
 The 2 commands can be combined:
 
-cme modify dpkg-control \~\~ 'source Uploaders:.sort
-Uploaders:.insort("John Doe<johndoe@foo.com>")'
+    cme modify dpkg-control ~~ 'source Uploaders:.sort Uploaders:.insort("John Doe<johndoe@foo.com>")'
 
-See also
-<a href="http://manpages.debian.org/cgi-bin/man.cgi?query=Config%3A%3AModel%3A%3ADpkg&apropos=0&sektion=0&manpath=Debian+unstable+sid&format=html&locale=en">Config::Model::Dpkg</a>
-page on Debian.
+See also [Config::Model::Dpkg man page on Debian](http://manpages.debian.org/cgi-bin/man.cgi?query=Config%3A%3AModel%3A%3ADpkg&apropos=0&sektion=0&manpath=Debian+unstable+sid&format=html&locale=en).
 
 Other examples:
 
-"cme modify dpkg-control \~\~ 'binary:\~/.\*/ Depends:.sort' -save" or
-"cme modify dpkg-copyright \~\~ 'Files:.sort' -save "
+    cme modify dpkg-control ~~ 'binary:~/.*/ Depends:.sort' -save"
+    cme modify dpkg-copyright ~~ 'Files:.sort' -save "
