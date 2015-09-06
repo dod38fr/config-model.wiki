@@ -1,5 +1,3 @@
-== Editing configuration files with cme ==
-
 [http://search.cpan.org/dist/App-Cme/bin/cme cme] is the main command used to check or edit configuration files.
 
 This command takes 2 main arguments:

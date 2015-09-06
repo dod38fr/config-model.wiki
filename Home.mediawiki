@@ -25,6 +25,7 @@ Read more to learn about [[objectives and properties of Config-Model]]
 
 * Managing configuration with tools based on Config::Model
 ** [[Managing Lcdproc configuration with cme]]
+** [[Managing ssh configuration with cme]]
 * Getting started:
 ** Check or edit configuration files: [[Using cme]]
 ** Add full support for new configuration files: [[Creating models]]

@@ -1,6 +1,5 @@
 
-This page explains how to use cme to manage ssh user configuration. E.g.
-the file `~/.ssh/config`.
+This page explains how to use [cme]( http://search.cpan.org/dist/App-Cme/bin/cme) to manage ssh user configuration. E.g. the file `~/.ssh/config`. More details on cme and its GUI are given in this [page](../Using cme).
 
 ## Installation
 ### Debian/Ubuntu
@@ -21,7 +20,8 @@ Run
     cpanm Config::Model::OpenSsh
     cpanm Config::Model::TkUI
 
-## Checking your configuration
+## Usage
+### Checking your configuration
 
 Simply run `cme check ssh`:
 ```
@@ -45,7 +45,7 @@ check done
 
 The `edit` `modify` and `shell` commands described below can be applied the same way to `system-ssh`.
 
-## Editing your configuration with a graphical interface
+### Editing your configuration with a graphical interface
 
 Once you run `cme edit ssh`, you will see a window like:
 
@@ -69,9 +69,9 @@ To change a value (e.g. `ForwardX11Trusted`), you can:
 Once, this is done, you need to save the changes to the configuration by
 clicking on File->save menu.
 
-## Terminal interface
+### Edit configuration with a shell like interface
 
-If you have trouble running the graphical interface, you can fallback on
+If you have trouble running the graphical interface, you can use 
 a shell like interface by running `cme shell ssh` command:
 
 ```
@@ -107,9 +107,30 @@ $
 
 For more details, see the documentation on [available commands](http://search.cpan.org/perldoc?Config%3A%3AModel%3A%3ASimpleUI#USER_COMMAND_SYNTAX)
 
-## common tasks with the command line
+## common tasks with cme command line
 
-### modification
+### Upgrade your ssh configuration
+
+You can migrate your old ssh configuration file (```~/.ssh/config```) with the following command:
+```
+cme migrate ssh
+```
+
+Note: migration is quite simple: drop old parameters that are now ignored by ssh (e.g. 
+[```UseRsh```](http://search.cpan.org/dist/Config-Model-OpenSsh/lib/Config/Model/models/Ssh/HostElement.pod#UseRsh)
+and [```FallBackToRsh```](http://search.cpan.org/dist/Config-Model-OpenSsh/lib/Config/Model/models/Ssh/HostElement.pod#FallBackToRsh``` ).
+
+### Upgrade your sshd configuration
+
+You can migrate your old sshd configuration file (```/etc/ssh/sshd_config```) with the following command:
+```
+sudo cme migrate sshd
+```
+This command migrates
+* ```AuthorizedKeysFile2``` values in [```AuthorizedKeysFile```](http://search.cpan.org/dist/Config-Model-OpenSsh/lib/Config/Model/models/Sshd/MatchElement.pod#AuthorizedKeysFile2)
+* ```KeepAlive``` value in [```TCPKeepAlive```](http://search.cpan.org/dist/Config-Model-OpenSsh/lib/Config/Model/models/Sshd.pod#TCPKeepAlive)
+
+### modification of configuration 
 
 You can use the `modify` subcommand of `cme` to perform a similar task on the
 command line:
