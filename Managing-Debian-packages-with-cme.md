@@ -25,7 +25,7 @@ If you want an interactive way to edit or fix your files, run:
 
 You will get a GUI like:
 
-![cme-dpkg-001](File:image/cme-dpkg-001.png)
+![cme dpkg editor](images/cme-dpkg-001.png)
 
 The tree on the left is a structured view of Debian package files where
 * `control` represents `debian/control` file
