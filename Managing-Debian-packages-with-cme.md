@@ -36,13 +36,13 @@ The tree on the left is a structured view of Debian package files where
 To view `Testsuite` parameter in from control file, open `control` then `source`
 and click on `Testsuite`. You will get a screen like:
 
-![cme-dpkg-002](File:image/cme-dpkg-002.png)
+![cme-dpkg-002](File:images/cme-dpkg-002.png)
 
 The right part of the window is dedicated to view or edit the content of a tree element. The example above shows the Testsuite parameter which is empty.
 
 The example below shows the view of `Build-Depends` field (which is a hash item in Config::Model taxonomy). The orange arrow indicates a warning with the `moarvm` dependency.
 
-![cme-dpkg-003](File:image/cme-dpkg-003.png)
+![cme-dpkg-003](File:images/cme-dpkg-003.png)
 
 
 In the GUI, use menu:
