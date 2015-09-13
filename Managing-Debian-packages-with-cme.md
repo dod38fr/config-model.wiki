@@ -38,11 +38,29 @@ and click on `Testsuite`. You will get a screen like:
 
 ![cme-dpkg-002](images/cme-dpkg-002.png)
 
-The right part of the window is dedicated to view or edit the content of a tree element. The example above shows the Testsuite parameter which is empty.
+The right part of the window is dedicated to view or edit the content
+of a tree element. The example above shows the Testsuite parameter
+which is empty.
 
-The example below shows the view of `Build-Depends` field (which is a hash item in Config::Model taxonomy). The orange arrow indicates a warning with the `moarvm` dependency.
+The example below shows the view of `Build-Depends` field (which is a
+*hash* item in Config::Model words). The orange arrow indicates a
+warning with the `moarvm` dependency.
 
 ![cme-dpkg-003](images/cme-dpkg-003.png)
+
+Now let's check what going on with this `moarvm` parameter. After a
+right-click on the line of this parameter, you will see:
+
+![cme-dpkg-004](images/cme-dpkg-004.png)
+
+The text in orange give more details about the warning. This one can
+be fixed by clicking on *Apply 1 fixes* button or by editing the value
+in the top entry widget. The *Store* button check and stores the
+edited value in the tree on the left side of the window.
+
+To add or remove a dependency, right-click on `Build-Depends`:
+
+![cme-dpkg-004](images/cme-dpkg-005.png)
 
 
 In the GUI, use menu:
