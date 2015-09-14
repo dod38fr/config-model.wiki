@@ -60,7 +60,7 @@ edited value in the tree on the left side of the window.
 
 To add or remove a dependency, right-click on `Build-Depends`:
 
-![cme-dpkg-004](images/cme-dpkg-005.png)
+![cme-dpkg-005](images/cme-dpkg-005.png)
 
 
 In the GUI, use menu:
