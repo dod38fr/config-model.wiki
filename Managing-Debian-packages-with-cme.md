@@ -33,6 +33,8 @@ The tree on the left is a structured view of Debian package files where
 * `patches` represents the content of `debian/patches` directory
 * `compat` shows the content of `debian/compat`
 
+### Maintaining the control file
+
 To view `Testsuite` parameter in from control file, open `control` then `source`
 and click on `Testsuite`. You will get a screen like:
 
@@ -62,12 +64,66 @@ To add or remove a dependency, right-click on `Build-Depends`:
 
 ![cme-dpkg-005](images/cme-dpkg-005.png)
 
+Then:
+* to remove a dependency, select an entry and click on the eraser icon
+* to add a dependency, type the package name in the entry under the row of buttons, and click on either `insert item` to append the new dependency
+* you can also edit a dependency: select this dependency, edit it in the entry, and click on `set selected`
+
+### Maintaining patches
+
+The header of patches can also be edited according to
+[DEP-3 specification](http://dep.debian.net/deps/dep3/). Open the
+`patches` element and one of the patches. You will get something like:
+
+![cme-dpkg-007](images/cme-dpkg-007.png)
+
+Then right-click on  Synopsis or Description to update the patch information.
+
+You can document the upstream bug number by cut'n'paste: copy the URL in the cut buffer and middle
+click on `Bug` item.
+
+Once common task is to document the Debian bug number that is fixed by
+this patch. Dep-3 allows the syntax `Bug-<vendor>`. To save the Debian
+bug URL, a new item `Bug-Debian` must be created. First right-click on
+the patch name. You will get something like:
+
+![cme-dpkg-006](images/cme-dpkg-006.png)
+
+Then enter `Bug-Debian` in the entry below `accept: /^Bug-.*/` and hit Return. A new
+line will show up below `Bug`:
+
+![cme-dpkg-008](images/cme-dpkg-008.png)
+
+Then, you can cut'n'paste the Debian bug URL on this new line.
+
+### Maintaining Debian copyright file
+
+Debian copyright file can be maintained in a similar fashion:
+
+![cme-dpkg-009](images/cme-dpkg-009.png)
+
+Because of the checks done by `cme`, you cannot fill the license
+`short_name` in the `Files` entry before doing either:
+* create the `License` in the global license section (highlighted above)
+* fill the `full_license` text
+
+To create a new global license, right-click on `License`, add a new
+license in the `Item:` field:
+
+![cme-dpkg-009](images/cme-dpkg-009.png)
+
+and then click on the green plus icon. If the license is well know
+(i.e. by Software::License), the license text will be filled
+automatically. Otherwise, you can cut-n-paste the license in the
+`text` item.
+
 
 In the GUI, use menu:
 * "File -> check" to check for errors
 * "File -> wizard" to check for warnings (check the ''stop on warnings'' button)
 
 I agree that the GUI still needs some improvements (help is welcome there)
+
 
 ### Debian copyright file maintenance
 
