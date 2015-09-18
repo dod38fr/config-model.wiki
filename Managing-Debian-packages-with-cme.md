@@ -1,17 +1,13 @@
 ## Managing Debian package files with cme
 
-Config::Model provides a model of Debian source package. This model is
-still incomplete but it already provide checks for several files
-including control and copyright file.
+### Quick summary
 
-To check your package run the following command in the package source
+[cme](http://search.cpan.org/dist/App-Cme/bin/cme) provides a set of tool to help you maintain Debian package files.
+
+To check your package files, run the following command in the package source
 directory:
 
     cme check dpkg
-
-You can upgrade your old files with:
-
-    cme migrate dpkg
 
 If some warnings are still displayed, you can try this command to fix
 the warnings (but create a backup before as the automatic fixes may not
@@ -27,11 +23,27 @@ You will get a GUI like:
 
 ![cme dpkg editor](images/cme-dpkg-001.png)
 
+These commands can be applied also to part of your files:
+
+    cme edit dpkg-control
+    cme check dpkg-copyright
+    cme check dpkg-patches
+    cme edit dpkg-patch my-patch
+
+Bash completion is available for all commands and sub-commands.
+
+### GUI main structure
+
 The tree on the left is a structured view of Debian package files where
 * `control` represents `debian/control` file
 * likewise, `copyright` represents the content of `debian/copyright` file
 * `patches` represents the content of `debian/patches` directory
 * `compat` shows the content of `debian/compat`
+
+
+In the GUI, you can use the menu with:
+* "File -> check" to check for errors
+* "File -> wizard" to check for warnings (don't forget to set the ''stop on warnings'' button)
 
 ### Maintaining the control file
 
@@ -117,12 +129,6 @@ and then click on the green plus icon. If the license is well know
 automatically. Otherwise, you can cut-n-paste the license in the
 `text` item.
 
-
-In the GUI, use menu:
-* "File -> check" to check for errors
-* "File -> wizard" to check for warnings (check the ''stop on warnings'' button)
-
-I agree that the GUI still needs some improvements (help is welcome there)
 
 
 ### Debian copyright file maintenance
