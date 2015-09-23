@@ -69,8 +69,9 @@ right-click on the line of this parameter, you will see:
 
 The text in orange give more details about the warning. This one can
 be fixed by clicking on *Apply 1 fixes* button or by editing the value
-in the top entry widget. The *Store* button check and stores the
-edited value in the tree on the left side of the window.
+in the top entry widget. The *Store* button checks and stores the
+edited value in the tree on the left side of the window (not yet in
+the Debian package files).
 
 To add or remove a dependency, right-click on `Build-Depends`:
 
@@ -91,22 +92,25 @@ The header of patches can also be edited according to
 
 Then right-click on  Synopsis or Description to update the patch information.
 
-You can document the upstream bug number by cut'n'paste: copy the URL in the cut buffer and middle
-click on `Bug` item.
+You can document the upstream bug number by cut'n'paste: copy the URL
+in the cut buffer and middle click on `Bug` item. This step can be
+done several times to store several URLs.
 
-Once common task is to document the Debian bug number that is fixed by
-this patch. Dep-3 allows the syntax `Bug-<vendor>`. To save the Debian
-bug URL, a new item `Bug-Debian` must be created. First right-click on
-the patch name. You will get something like:
+You can use a similar trick to document Debian bug URL in `Bug-Debian` field
+(from libconfig-model-perl 2.069)
+
+Dep-3 also allows the syntax `Bug-<vendor>` to save a vendor specific
+URL.  First right-click on the patch name. You will get something
+like:
 
 ![cme-dpkg-006](images/cme-dpkg-006.png)
 
-Then enter `Bug-Debian` in the entry below `accept: /^Bug-.*/` and hit Return. A new
-line will show up below `Bug`:
+Then enter `Bug-Something` in the entry below `accept: /^Bug-.*/` and
+hit Return. A new line will show up below `Bug`:
 
 ![cme-dpkg-008](images/cme-dpkg-008.png)
 
-Then, you can cut'n'paste the Debian bug URL on this new line.
+Then, you can cut'n'paste the vendor bug URL on this new line.
 
 ### Maintaining Debian copyright file
 
