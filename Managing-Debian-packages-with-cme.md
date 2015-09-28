@@ -137,49 +137,76 @@ automatically. Otherwise, you can cut-n-paste the license in the
 
 ### Debian copyright file maintenance
 
+#### Check a file
+
 If you're interested only in checking or updating debian copyright file
 (i.e. `debian/copyright`) for DEP-5 syntax, you can run:
 
     cme check dpkg-copyright
 
-and to update the `Format` field to the official URL:
+#### Fix most warnings
+
+Most of the warnings can be automatically fixed with:
 
     cme fix dpkg-copyright
+
+Once caveat though: cme imposes an ordering of fields which matches the
+order of the documentation. The first time you use this command may result
+in a diff bigger than you expected.
+
+#### Update a package
 
 When package is upgraded, you need also to update the content of the
 copyright file:
 
     cme update dpkg-copyright
 
-### Example for update of Debian control files with 'cme modify'
+#### Miscellaneous modification with a command line
 
-Modify a value with the command line:
+[cme](http://search.cpan.org/dist/App-Cme/bin/cme) can be used as a
+command line modify a value in Debian package file.  For instance,
+this command adds a `Comment` field in `debian/copyright`:
 
     cme modify dpkg-copyright ~~ 'Comment="Modified with cme"'
 
-Or apply more systematic changes. This example updates copyright years
-for all `Files` entries in `debian/copyright`:
+You can also append text to an existing field:
 
-    cme modify dpkg-copyright ~~ 'Files:~/./ Copyright=~"s/2013/2014/"'
+    cme modify dpkg-copyright ~~ 'Comment.=" dpkg control"'
 
-remove an uploader from control files
+Or modify in place a field with a Perl substitution:
 
-    cme modify dpkg control source Uploaders:-~/johndoe/
+    cme modify dpkg-copyright ~~ 'Comment=~s/control/copyright/'
 
-or
+If you don't like the above comment, you can also remove it:
 
-    cme modify dpkg-control ~~ source Uploaders:-~/dod/
+    cme modify dpkg-copyright ~~ 'Comment~'
+
+Other operations on simple parameters (aka "leaf" parameters) are possible. See
+[leaf operation doc](https://metacpan.org/pod/Config::Model::Loader#leaf-operation1)
+
+More examples are documented in Config::Model::Dpkg man page.
+
+Modification of items like `Uploaders` is slightly more complicated
+since this parameter is a list. Operation on a list are usually done using a numeric index
+but that's not very pratical.
+
+First example, let's add yourself to the list of uploaders. This is taken care
+of by the `:.push()` function. These calls yield the same result:
+
+    cme modify dpkg-control ~~ "source Uploaders:.push($DEBEMAIL)"
+    cme modify dpkg ~~ "control source Uploaders:.push($DEBEMAIL)"
+
+Note that operations on a list always begin with `:`.
+
+Removal is done with `:` operator and a pattern matching. In the
+example below, all uploader matching `john` are removed:
+
+    cme modify dpkg 'control source Uploaders:-~/john/i'
 
 If you want to remove a guy named Ian, you'll have to be a little more
 specific to avoid removing all debian developers:
 
     cme modify dpkg-control ~~ source Uploaders:-="Ian Smith<iansmith@debian.org>"
-
-add a new uploader. The quotes are required otherwise bash will
-complain. These 2 commands give the same results:
-
-    cme modify dpkg-control ~~ 'source Uploaders:<"John Doe<johndoe@foo.com>"'
-    cme modify dpkg-control ~~ 'source Uploaders:.push("John Doe<johndoe@foo.com>")'
 
 Add an uploader to a sorted list of Uploaders (yes, insort, with a 'o',
 not "insert" with a 'e'):
@@ -195,6 +222,35 @@ list of uploaders:
 The 2 commands can be combined:
 
     cme modify dpkg-control ~~ 'source Uploaders:.sort Uploaders:.insort("John Doe<johndoe@foo.com>")'
+
+Some other parameters like `binary` in control file are actually a
+hash element. The binary package name is a key of a hash. Likewise the
+name of a patch if the key of the element. For instance, you can use
+one of these command to set up Debian bug number:
+
+    cme modify dpkg-patches ~~ 'patches:fix-debci Bug-Debian:="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=785528"'
+    cme modify dpkg-patch fix-debci 'Bug-Debian:="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=785528"'
+
+Hash elements can also be removed. The following command will remove a
+binary package from `control` file:
+
+    cme modify dpkg-control ~~ binary:-libconfig-model-perl
+
+
+More systematic changes. The operator `:~/<regexp>/` triggers a
+loop. The instructions after this operator are applied to all the
+element that matches the regexp. The following example can be handy
+next January to update copyright years for all `Files` entries in
+`debian/copyright`:
+
+    cme modify dpkg-copyright ~~ 'Files:~/./ Copyright=~"s/2015/2016/"'
+
+One can be a little more subtle and apply a similar change to only
+debian files:
+
+    cme modify dpkg-copyright ~~ 'Files:~/^debian/ Copyright=~"s/2015/2016/"'
+
+
 
 See also [Config::Model::Dpkg man page on Debian](http://manpages.debian.org/cgi-bin/man.cgi?query=Config%3A%3AModel%3A%3ADpkg&apropos=0&sektion=0&manpath=Debian+unstable+sid&format=html&locale=en).
 
