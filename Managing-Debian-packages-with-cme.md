@@ -258,3 +258,49 @@ Other examples:
 
     cme modify dpkg-control ~~ 'binary:~/.*/ Depends:.sort' -save"
     cme modify dpkg-copyright ~~ 'Files:.sort' -save "
+
+## Reporting issues
+
+In case of issues, enter a bug report. Depending of the kind of issue,
+several packages may be concerned:
+
+* GUI: [libconfig-model-tkui-perl BTS](http://bugs.debian.org/cgi-bin/pkgreport.cgi?src=libconfig-model-tkui-perl) or (upstream Config::Model::TkUI)[https://github.com/dod38fr/config-model-tk-ui/issues]
+* core issue: [libconfig-model-perl BTS](http://bugs.debian.org/cgi-bin/pkgreport.cgi?src=libconfig-model-perl) or (upstream Config::Model)[https://github.com/dod38fr/config-model/issues]
+* Dpkg issues: [libconfig-model-dpkg-perl BTS](http://bugs.debian.org/cgi-bin/pkgreport.cgi?src=libconfig-model-dpkg-perl)
+
+In case of doubt where to log the bug, please use:
+
+    reportbug libconfig-model-dpkg-perl
+
+## How can you help ?
+
+You can report issues or suggestion with the bug tracker
+
+You can also improve the Dpkg functionality:
+
+*install the software to modify Dpkg model:
+
+    apt-get install libconfig-model-itself-perl
+
+*clone Debian repository :
+
+    git clone git://anonscm.debian.org/pkg-perl/packages/libconfig-model-dpkg-perl.git
+    # or if you have an account on alioth:
+    git clone ssh://git.debian.org/git/pkg-perl/packages/libconfig-model-dpkg-perl.git
+
+*In the cloned repository:
+
+    config-model-edit -model Dpkg
+
+For more information on how to modify a model, please read:
+* [How to add a new parameter - OpenSsh example](https://github.com/dod38fr/config-model/wiki/How-to-add-a-new-parameter-to-an-existing-model]
+
+For more information on what is a model:
+* (Introduction to model creation with Config::Model)[http://search.cpan.org/dist/Config-Model/lib/Config/Model/Manual/ModelCreationIntroduction.pod]
+* (Element declaration in a node)[http://search.cpan.org/dist/Config-Model/lib/Config/Model/Node.pm#Element_declaration]
+* (Value element properties)(http://search.cpan.org/dist/Config-Model/lib/Config/Model/Value.pm#Value_model_declaration]
+
+In case of issues, please:
+* send a mail to debian-perl mailing list
+* contact me on #perl channel on debian IRC.
+
