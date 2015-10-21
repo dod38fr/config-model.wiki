@@ -43,11 +43,11 @@ The tree on the left is a structured view of Debian package files where
 
 In the GUI, you can use the menu with:
 * "File -> check" to check for errors
-* "File -> wizard" to check for warnings (don't forget to set the ''stop on warnings'' button)
+* "File -> wizard" to check for warnings (you may want to set the ''stop on warnings'' button)
 
 ### Maintaining the control file
 
-To view `Testsuite` parameter in from control file, open `control` then `source`
+To view control `Testsuite` parameter from control file, open `control` then `source`
 and click on `Testsuite`. You will get a screen like:
 
 ![cme-dpkg-002](images/cme-dpkg-002.png)
@@ -57,7 +57,7 @@ of a tree element. The example above shows the Testsuite parameter
 which is empty.
 
 The example below shows the view of `Build-Depends` field (which is a
-*hash* item in Config::Model words). The orange arrow indicates a
+*hash* item in Config::Model words). The orange icon indicates a
 warning with the `moarvm` dependency.
 
 ![cme-dpkg-003](images/cme-dpkg-003.png)
@@ -68,10 +68,10 @@ right-click on the line of this parameter, you will see:
 ![cme-dpkg-004](images/cme-dpkg-004.png)
 
 The text in orange give more details about the warning. This one can
-be fixed by clicking on *Apply 1 fixes* button or by editing the value
-in the top entry widget. The *Store* button checks and stores the
-edited value in the tree on the left side of the window (not yet in
-the Debian package files).
+be fixed by clicking on "*Apply 1 fixes*" button or by editing the
+value in the widget above "*Reset*" and "*Delete*" buttons. The
+*Store* button checks and stores the edited value in the tree on the
+left side of the window (not yet in the Debian package files).
 
 To add or remove a dependency, right-click on `Build-Depends`:
 
@@ -97,7 +97,7 @@ in the cut buffer and middle click on `Bug` item. This step can be
 done several times to store several URLs.
 
 You can use a similar trick to document Debian bug URL in `Bug-Debian` field
-(from libconfig-model-perl 2.069)
+(requires libconfig-model-perl >= 2.069)
 
 Dep-3 also allows the syntax `Bug-<vendor>` to save a vendor specific
 URL.  First right-click on the patch name. You will get something
@@ -129,13 +129,13 @@ license in the `Item:` field:
 ![cme-dpkg-009](images/cme-dpkg-009.png)
 
 and then click on the green plus icon. If the license is well know
-(i.e. by Software::License), the license text will be filled
+(i.e. known by Software::License ;-) ), the license text will be filled
 automatically. Otherwise, you can cut-n-paste the license in the
 `text` item.
 
 
 
-### Debian copyright file maintenance
+### Maintenance with command lines
 
 #### Check a file
 
@@ -144,14 +144,18 @@ If you're interested only in checking or updating debian copyright file
 
     cme check dpkg-copyright
 
+Liekwise, all the package files can be checked with:
+
+    cme check dpkg
+
 #### Fix most warnings
 
 Most of the warnings can be automatically fixed with:
 
-    cme fix dpkg-copyright
+    cme fix dpkg
 
 Once caveat though: cme imposes an ordering of fields which matches the
-order of the documentation. The first time you use this command may result
+order of Debian documentation. The first time you use this command may result
 in a diff bigger than you expected.
 
 #### Update a package
@@ -160,6 +164,9 @@ When package is upgraded, you need also to update the content of the
 copyright file:
 
     cme update dpkg-copyright
+
+Currenrly, only `debian/copyright` file is modified during update. The
+command `cme update dpkg` will achieve the same result.
 
 #### Miscellaneous modification with a command line
 
@@ -187,24 +194,26 @@ Other operations on simple parameters (aka "leaf" parameters) are possible. See
 More examples are documented in Config::Model::Dpkg man page.
 
 Modification of items like `Uploaders` is slightly more complicated
-since this parameter is a list. Operation on a list are usually done using a numeric index
-but that's not very pratical.
+since this parameter is a list. Operation on a list are usually done
+using a numeric index but that's not very pratical. Let's see other
+ways.
 
 First example, let's add yourself to the list of uploaders. This is taken care
-of by the `:.push()` function. These calls yield the same result:
+of by the `:.push()` function. These 2 commands yield the same result:
 
     cme modify dpkg-control ~~ "source Uploaders:.push($DEBEMAIL)"
     cme modify dpkg ~~ "control source Uploaders:.push($DEBEMAIL)"
 
-Note that operations on a list always begin with `:`.
+Note that operations on a list always begin with "`:`".
 
-Removal is done with `:` operator and a pattern matching. In the
+Removal is done with "`:`" operator and a pattern matching. In the
 example below, all uploader matching `john` are removed:
 
     cme modify dpkg 'control source Uploaders:-~/john/i'
 
 If you want to remove a guy named Ian, you'll have to be a little more
-specific to avoid removing all debian developers:
+specific to avoid removing all debian developers. The following
+command removes a specific value from a list:
 
     cme modify dpkg-control ~~ source Uploaders:-="Ian Smith<iansmith@debian.org>"
 
@@ -214,19 +223,20 @@ not "insert" with a 'e'):
     cme modify dpkg-control ~~ 'source Uploaders:.insort("John Doe<johndoe@foo.com>")'
 
 The above command make sense only if the list is sorted. Let's sort the
-list of uploaders:
+list of uploaders with either:
 
     cme modify dpkg-control ~~ 'source Uploaders:@'
     cme modify dpkg-control ~~ 'source Uploaders:.sort'
 
-The 2 commands can be combined:
+`sort` and `insort` commands can be combined:
 
     cme modify dpkg-control ~~ 'source Uploaders:.sort Uploaders:.insort("John Doe<johndoe@foo.com>")'
 
-Some other parameters like `binary` in control file are actually a
-hash element. The binary package name is a key of a hash. Likewise the
-name of a patch if the key of the element. For instance, you can use
-one of these command to set up Debian bug number:
+Some other parameters like `binary` in control file are actually based
+on a hash. The binary package name is a key of this hash. Likewise the
+name of a patch if the key of "patches" hash. For instance, you can
+use one of these command to set up Debian bug number in a patch whole
+file is named `fix-debxi`:
 
     cme modify dpkg-patches ~~ 'patches:fix-debci Bug-Debian:="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=785528"'
     cme modify dpkg-patch fix-debci 'Bug-Debian:="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=785528"'
@@ -236,8 +246,7 @@ binary package from `control` file:
 
     cme modify dpkg-control ~~ binary:-libconfig-model-perl
 
-
-More systematic changes. The operator `:~/<regexp>/` triggers a
+For more systematic changes, the operator `:~/<regexp>/` triggers a
 loop. The instructions after this operator are applied to all the
 element that matches the regexp. The following example can be handy
 next January to update copyright years for all `Files` entries in
@@ -249,8 +258,6 @@ One can be a little more subtle and apply a similar change to only
 debian files:
 
     cme modify dpkg-copyright ~~ 'Files:~/^debian/ Copyright=~"s/2015/2016/"'
-
-
 
 See also [Config::Model::Dpkg man page on Debian](http://manpages.debian.org/cgi-bin/man.cgi?query=Config%3A%3AModel%3A%3ADpkg&apropos=0&sektion=0&manpath=Debian+unstable+sid&format=html&locale=en).
 
