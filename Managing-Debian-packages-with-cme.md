@@ -45,7 +45,7 @@ In the GUI, you can use the menu with:
 * "File -> check" to check for errors
 * "File -> wizard" to check for warnings (you may want to set the ''stop on warnings'' button)
 
-### Maintaining the control file
+### Maintaining Debian control file
 
 To view control `Testsuite` parameter from control file, open `control` then `source`
 and click on `Testsuite`. You will get a screen like:
@@ -168,7 +168,7 @@ copyright file:
 Currenrly, only `debian/copyright` file is modified during update. The
 command `cme update dpkg` will achieve the same result.
 
-#### Miscellaneous modification with a command line
+## Cme command line
 
 [cme](http://search.cpan.org/dist/App-Cme/bin/cme) can be used as a
 command line modify a value in Debian package file.  For instance,
@@ -281,7 +281,7 @@ In case of doubt where to log the bug, please use:
 
 ## How can you help ?
 
-You can report issues or suggestion with the bug tracker
+You can report issues or suggestions with github bug tracker
 
 You can also improve the Dpkg functionality:
 
