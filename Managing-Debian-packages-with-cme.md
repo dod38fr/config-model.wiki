@@ -285,19 +285,19 @@ You can report issues or suggestions with github bug tracker
 
 You can also improve the Dpkg functionality:
 
-*install the software to modify Dpkg model:
+*   install the software to modify Dpkg model:
 
-    apt-get install libconfig-model-itself-perl
+        apt-get install libconfig-model-itself-perl
 
-*clone Debian repository :
+*   clone Debian repository :
 
-    git clone git://anonscm.debian.org/pkg-perl/packages/libconfig-model-dpkg-perl.git
-    # or if you have an account on alioth:
-    git clone ssh://git.debian.org/git/pkg-perl/packages/libconfig-model-dpkg-perl.git
+        git clone git://anonscm.debian.org/pkg-perl/packages/libconfig-model-dpkg-perl.git
+        # or if you have an account on alioth:
+        git clone ssh://git.debian.org/git/pkg-perl/packages/libconfig-model-dpkg-perl.git
 
-*In the cloned repository:
+*   In the cloned repository:
 
-    config-model-edit -model Dpkg
+        config-model-edit -model Dpkg
 
 For more information on how to modify a model, please read:
 * [How to add a new parameter - OpenSsh example](https://github.com/dod38fr/config-model/wiki/How-to-add-a-new-parameter-to-an-existing-model)
