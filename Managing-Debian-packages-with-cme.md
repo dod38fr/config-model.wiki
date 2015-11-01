@@ -174,19 +174,19 @@ command `cme update dpkg` will achieve the same result.
 command line modify a value in Debian package file.  For instance,
 this command adds a `Comment` field in `debian/copyright`:
 
-    cme modify dpkg-copyright ~~ 'Comment="Modified with cme"'
+    cme modify dpkg-copyright 'Comment="Modified with cme"'
 
 You can also append text to an existing field:
 
-    cme modify dpkg-copyright ~~ 'Comment.=" dpkg control"'
+    cme modify dpkg-copyright 'Comment.=" dpkg control"'
 
 Or modify in place a field with a Perl substitution:
 
-    cme modify dpkg-copyright ~~ 'Comment=~s/control/copyright/'
+    cme modify dpkg-copyright 'Comment=~s/control/copyright/'
 
 If you don't like the above comment, you can also remove it:
 
-    cme modify dpkg-copyright ~~ 'Comment~'
+    cme modify dpkg-copyright 'Comment~'
 
 Other operations on simple parameters (aka "leaf" parameters) are possible. See
 [leaf operation doc](https://metacpan.org/pod/Config::Model::Loader#leaf-operation1)
@@ -201,8 +201,8 @@ ways.
 First example, let's add yourself to the list of uploaders. This is taken care
 of by the `:.push()` function. These 2 commands yield the same result:
 
-    cme modify dpkg-control ~~ "source Uploaders:.push($DEBEMAIL)"
-    cme modify dpkg ~~ "control source Uploaders:.push($DEBEMAIL)"
+    cme modify dpkg-control "source Uploaders:.push($DEBEMAIL)"
+    cme modify dpkg "control source Uploaders:.push($DEBEMAIL)"
 
 Note that operations on a list always begin with "`:`".
 
@@ -215,22 +215,22 @@ If you want to remove a guy named Ian, you'll have to be a little more
 specific to avoid removing all debian developers. The following
 command removes a specific value from a list:
 
-    cme modify dpkg-control ~~ source Uploaders:-="Ian Smith<iansmith@debian.org>"
+    cme modify dpkg-control 'source Uploaders:-="Ian Smith<iansmith@debian.org>"'
 
 Add an uploader to a sorted list of Uploaders (yes, insort, with a 'o',
 not "insert" with a 'e'):
 
-    cme modify dpkg-control ~~ 'source Uploaders:.insort("John Doe<johndoe@foo.com>")'
+    cme modify dpkg-control 'source Uploaders:.insort("John Doe<johndoe@foo.com>")'
 
 The above command make sense only if the list is sorted. Let's sort the
 list of uploaders with either:
 
-    cme modify dpkg-control ~~ 'source Uploaders:@'
-    cme modify dpkg-control ~~ 'source Uploaders:.sort'
+    cme modify dpkg-control 'source Uploaders:@'
+    cme modify dpkg-control 'source Uploaders:.sort'
 
 `sort` and `insort` commands can be combined:
 
-    cme modify dpkg-control ~~ 'source Uploaders:.sort Uploaders:.insort("John Doe<johndoe@foo.com>")'
+    cme modify dpkg-control 'source Uploaders:.sort Uploaders:.insort("John Doe<johndoe@foo.com>")'
 
 Some other parameters like `binary` in control file are actually based
 on a hash. The binary package name is a key of this hash. Likewise the
@@ -238,13 +238,13 @@ name of a patch if the key of "patches" hash. For instance, you can
 use one of these command to set up Debian bug number in a patch whole
 file is named `fix-debxi`:
 
-    cme modify dpkg-patches ~~ 'patches:fix-debci Bug-Debian:="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=785528"'
+    cme modify dpkg-patches 'patches:fix-debci Bug-Debian:="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=785528"'
     cme modify dpkg-patch fix-debci 'Bug-Debian:="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=785528"'
 
 Hash elements can also be removed. The following command will remove a
 binary package from `control` file:
 
-    cme modify dpkg-control ~~ binary:-libconfig-model-perl
+    cme modify dpkg-control 'binary:-libconfig-model-perl
 
 For more systematic changes, the operator `:~/<regexp>/` triggers a
 loop. The instructions after this operator are applied to all the
@@ -252,19 +252,25 @@ element that matches the regexp. The following example can be handy
 next January to update copyright years for all `Files` entries in
 `debian/copyright`:
 
-    cme modify dpkg-copyright ~~ 'Files:~/./ Copyright=~"s/2015/2016/"'
+    cme modify dpkg-copyright 'Files:~/./ Copyright=~"s/2015/2016/"'
 
 One can be a little more subtle and apply a similar change to only
 debian files:
 
-    cme modify dpkg-copyright ~~ 'Files:~/^debian/ Copyright=~"s/2015/2016/"'
+    cme modify dpkg-copyright 'Files:~/^debian/ Copyright=~"s/2015/2016/"'
 
 See also [Config::Model::Dpkg man page on Debian](http://manpages.debian.org/cgi-bin/man.cgi?query=Config%3A%3AModel%3A%3ADpkg&apropos=0&sektion=0&manpath=Debian+unstable+sid&format=html&locale=en).
 
-Other examples:
+The following examples sorts the dependency list in all binary
+packages. By deafult, `cme` saves a file only if the semantic content
+has changed. Sorting a list is not such a change, so the `-save`
+option must be used to force `cme` to save the file.
 
-    cme modify dpkg-control ~~ 'binary:~/.*/ Depends:.sort' -save"
-    cme modify dpkg-copyright ~~ 'Files:.sort' -save "
+    cme modify dpkg-control -save 'binary:~/.*/ Depends:.sort'
+
+This example sorts all `Files` entries in the copyright file:
+
+    cme modify dpkg-copyright -save 'Files:.sort'
 
 ## Reporting issues
 
