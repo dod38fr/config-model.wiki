@@ -275,6 +275,25 @@ This example sorts all `Files` entries in the copyright file:
 
     cme modify dpkg-copyright -save 'Files:.sort'
 
+## Fuse my files
+
+For what it's worth, `cme` also provides a
+[fuse interface](http://search.cpan.org/dist/App-Cme/lib/App/Cme/Command/fusefs.pm).
+This may be useful if you want, for instance, to compare the content of a license
+text with the original license:
+
+    mkdir myfuse
+    cme fusefs dpkg-copyright -fuse-dir myfuse/
+    diff expat.txt myfuse/License/Expat/text
+
+You can use your favorite editor to modify the license text:
+
+    emacs myfuse/License/Expat/text
+
+To unmount the fuse file system (and save any changes), run:
+
+    fusermount -u myfuse
+
 ## Reporting issues
 
 In case of issues, enter a bug report. Depending of the kind of issue,
