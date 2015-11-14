@@ -157,7 +157,7 @@ Most of the warnings can be automatically fixed with:
 Once caveat though: cme imposes an ordering of fields which matches
 the order of Debian documentation. The first time you use this command
 may result in a diff bigger than you expected. You can mitigate this
-problem by running first `cme modify dpkg -save`. This command
+problem by running first `cme modify dpkg -save` (with cme 1.008). This command
 re-orders the content of the files, but it may also fill-in default
 values or choke on errors in dpkg files.
 
