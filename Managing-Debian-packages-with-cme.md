@@ -154,9 +154,11 @@ Most of the warnings can be automatically fixed with:
 
     cme fix dpkg
 
-Once caveat though: cme imposes an ordering of fields which matches the
-order of Debian documentation. The first time you use this command may result
-in a diff bigger than you expected.
+Once caveat though: cme imposes an ordering of fields which matches
+the order of Debian documentation. The first time you use this command
+may result in a diff bigger than you expected. You can mitigate this
+problem by running first `cme modify dpkg -save`. This command will
+mostly re-order and indent the content of the files.
 
 #### Update a package
 
