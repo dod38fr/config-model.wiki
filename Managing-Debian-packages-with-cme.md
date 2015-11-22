@@ -163,6 +163,8 @@ values or choke on errors in dpkg files.
 
 #### Update a package
 
+Warning: this part is still experimental. Always check the result.
+
 When package is upgraded, you need also to update the content of the
 copyright file:
 
