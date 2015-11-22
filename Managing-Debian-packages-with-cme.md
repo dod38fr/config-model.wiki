@@ -32,6 +32,12 @@ These commands can be applied also to part of your files:
 
 Bash completion is available for all commands and sub-commands.
 
+### Installation
+
+Run:
+
+    sudo apt-get install cme libconfig-model-dpkg-perl libconfig-model-tkui-perl
+
 ### GUI main structure
 
 The tree on the left is a structured view of Debian package files where
