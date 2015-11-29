@@ -28,7 +28,7 @@ Otherwise, use [cpanm](http://search.cpan.org/dist/App-cpanminus/).
 
 In the directory `config-model-openssh` installed by git, run
 
-	config-model-edit -model Ssh
+	cme meta edit # or "config-model-edit -model Ssh" for older Config::Model::Itself
 
 You should get this window:
 
