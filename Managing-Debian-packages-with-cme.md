@@ -2,7 +2,7 @@
 
 ### Quick summary
 
-[cme](http://search.cpan.org/dist/App-Cme/bin/cme) provides a set of tool to help you maintain Debian package files.
+[cme](http://search.cpan.org/dist/App-Cme/bin/cme) provides a set of tools to help you maintain Debian package files.
 
 To check your package files, run the following command in the package source
 directory:
