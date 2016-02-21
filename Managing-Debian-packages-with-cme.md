@@ -179,6 +179,9 @@ copyright file:
 Currenrly, only `debian/copyright` file is modified during update. The
 command `cme update dpkg` will achieve the same result.
 
+Update results can be improved by tweaking some files in `debian` directory.
+See [Updating debian copyright file with cme].
+
 ## Cme command line
 
 [cme](http://search.cpan.org/dist/App-Cme/bin/cme) can be used as a
