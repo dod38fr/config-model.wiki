@@ -16,7 +16,11 @@ package.
 
 ## Getting started
 
+### Installation
+
 First install [libonfig-model-dpkg-perl](https://packages.qa.debian.org/libc/libconfig-model-dpkg-perl.html) at least at version 2.074.
+
+### Sorting out skipped files warnings
 
 Then, run `scan-copyrights` in your source package file. The command
 will probably issue a lot of messages like:
@@ -76,5 +80,71 @@ You can also use the GUI provided by `cme edit dpkg`:
 
 ![cme-dpkg-scan-cop-patterns](images/cme-dpkg-scan-cop-patterns.png)
 
+For more information, please see [Dpkg::Copyright::Scanner man page](http://manpages.debian.org/cgi-bin/man.cgi?query=Dpkg%3A%3ACopyright%3A%3AScanner&apropos=0&sektion=0&manpath=Debian+unstable+sid&format=html&locale=en), section "Selecting or ignoring files to scan".
 
+### Filling missing information
+
+Once the skipped files are sorted out, you can re-run
+`scan-copyrights` command. The output may show a list of problematic
+files:
+
+    The following paths are missing information:
+    - 3rdparty/README.md: missing copyright and license
+    - 3rdparty/libuv/checksparse.sh: missing copyright
+    - 3rdparty/libuv/docs/src/conf.py: missing copyright and license
+    - 3rdparty/libuv/gyp_uv.py: missing copyright and license
+    - 3rdparty/libuv/src/unix/spinlock.h: missing copyright
+    - Configure.pl: missing copyright and license
+    - README.markdown: missing copyright and license
+    - docs/6model-parametric-extensions.markdown: missing copyright and license
+    - docs/README.md: missing copyright and license
+    - lib/MAST/Nodes.nqp: missing copyright and license
+    - lib/README.md: missing copyright and license
+    - ports/macports/README.md: missing copyright and license
+    - tools/ucd2c.pl: missing copyright and license
+    - tools/update_ops.p6: missing copyright and license
+    You may want to add a line in debian/fill.copyright.blanks.yml
+
+Information may be missing because the source file does not contain
+information or because `licensecheck` failed to parse the file. (in
+the latter case, you can create a bug against
+devscripts package](https://bugs.debian.org/cgi-bin/pkgreport.cgi?pkg=devscripts) )
+
+For each file, you'll have to read the file and use your best judgment
+to either ignore the file or provide missing information.
+
+The missing information can be specified in
+`debian/fill.copyright.blanks.yml`. Each entry is a pattern, usually a
+directory name or a complete path, followed by missing information (or
+a special instruction to skip the file). For instance:
+
+    ---
+    3rdparty/dynasm/:
+      license: Expat
+    3rdparty/dyncall/:
+      copyright: 2007-2015, Daniel Adler <dadler@uni-goettingen.de>
+      license: ISC
+    3rdparty/libtommath/:
+      copyright: Tom St Denis, tomstdenis@gmail.com
+      license: dwtfyw-license
+    3rdparty/libtommath/bn_mp_div.c:
+      skip: '1'
+    docs/moar.pod:
+      license: Artistic-2.0
+    src/:
+      comment: Almost no file in src has legal information. This entry provides default
+        legal info for all files in there
+      copyright: the MoarVM contributors. See the CREDITS file
+      license: Artistic-2.0
+    src/gc/debug.h:
+      skip: '1'
+
+Note that these entries are handled as defailt values, they will
+always be superseded by information found in files (which may happen
+when the pakcage is upgraded.
+
+As before, you can edit edit this file with your favorite editor or
+with `cme edit dpkg`.
+
+For more information, please see [Dpkg::Copyright::Scanner man page](http://manpages.debian.org/cgi-bin/man.cgi?query=Dpkg%3A%3ACopyright%3A%3AScanner&apropos=0&sektion=0&manpath=Debian+unstable+sid&format=html&locale=en), section "Filling the blanks".
 
