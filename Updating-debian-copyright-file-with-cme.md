@@ -141,10 +141,65 @@ a special instruction to skip the file). For instance:
 
 Note that these entries are handled as defailt values, they will
 always be superseded by information found in files (which may happen
-when the pakcage is upgraded.
+when the package is upgraded.
 
 As before, you can edit edit this file with your favorite editor or
 with `cme edit dpkg`.
 
-For more information, please see [Dpkg::Copyright::Scanner man page](http://manpages.debian.org/cgi-bin/man.cgi?query=Dpkg%3A%3ACopyright%3A%3AScanner&apropos=0&sektion=0&manpath=Debian+unstable+sid&format=html&locale=en), section "Filling the blanks".
+For more information, please see  section "Filling the blanks" of [Dpkg::Copyright::Scanner man page](http://manpages.debian.org/cgi-bin/man.cgi?query=Dpkg%3A%3ACopyright%3A%3AScanner&apropos=0&sektion=0&manpath=Debian+unstable+sid&format=html&locale=en).
 
+### Trying update
+
+Once you're satisfied with the information extracted from source
+file. it's time to actually merge this information with the content of
+the existing `debian/copyright` files (if any).
+
+First, make sure that your current `copyright` file is archived in
+your VCS (be it git, svn or whatever).
+
+Then `cme update dpkg-copyright`. Using the content of the source files, this
+command will:
+
+* update copyright and license information in existing entries
+* remove entries of removed files or directories
+* add license text as needed (for known licenses)
+
+Once this command is run, you must check the result and complete any
+missing information (e.g. license text of unknonw licenses).
+
+### Fixing wrong entries
+
+Despites the precautions taken above, some entries may still have
+wrong information. Either:
+
+* missing license text or comment
+* wrong copyright or license information
+
+You may correct the first kind of error directly in the resulting
+`copyright` file. Any re-run of `cme update dpkg-copyright` will keep
+these information.
+
+Correcting wrong copyright or license information is more problematic:
+cme considers that information found in files is more exact than old
+data found in `debian/copyright`. Thus, running `cme update
+dpkg-copyright` will clobber your manual updates.
+
+You can instruct cme to alter or set specific copyright entries in
+"debian/fix.scanned.copyright" file. Each line of this file will be
+handled by [Config::Model::Loader](http://search.cpan.org/dist/Config-Model/lib/Config/Model/Loader.pm#load_string_syntax)
+to modify copyright information.
+
+For instance, if the extracted copyright contains:
+
+    Files: *
+    Copyright: 2014-2015, Adam Kennedy <adamk@cpan.org> "foobar
+    License: Artistic or GPL-1+
+
+You may add this line in `debian/fix.copyright` file:
+
+    ! Files:'*' Copyright=~s/\s*".*//
+
+As before, you can edit edit this file with your favorite editor.
+`cme edit dpkg` will soon support this file as well.
+
+For more information, please see  section "Tweak results" of [Config::Model::Dpkg::Copyright man page](http://manpages.debian.org/cgi-bin/man.cgi?query=Config%3A%3AModel%3A%3ADpkg%3A%3ACopyright&apropos=0&sektion=0&manpath=Debian+unstable+sid&format=html&locale=en).
