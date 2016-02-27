@@ -203,3 +203,47 @@ As before, you can edit edit this file with your favorite editor.
 `cme edit dpkg` will soon support this file as well.
 
 For more information, please see  section "Tweak results" of [Config::Model::Dpkg::Copyright man page](http://manpages.debian.org/cgi-bin/man.cgi?query=Config%3A%3AModel%3A%3ADpkg%3A%3ACopyright&apropos=0&sektion=0&manpath=Debian+unstable+sid&format=html&locale=en).
+
+### Bugs
+
+In case of issues, please file a bug against [libconfig-model-dpkg-perl](https://bugs.debian.org/cgi-bin/pkgreport.cgi?src=libconfig-model-dpkg-perl)
+
+## Common problems
+
+### Garbage in copyright information of a file
+
+This is caused by lines like this in the source file:
+
+    function foo(c) { ...
+
+The bug is in licensecheck but is very hard to fix since '(c)' has a
+legal value and is often used to specify copyright.
+
+You should add an entry in `fill.copyright.blanks.yml` to ignore this file
+
+### Garbage in copyright information of a directory
+
+A file that trips the `licensecheck` bug described above is contained
+in a directory that contains no copyright information. I.e. no files
+in there have a copyright statement. YOu chouls use `licensecheck` to
+identify the file tripping the bug and set `fill.copyright.blanks.yml`
+to ignore it.
+
+For instance, with a wrong entry like :
+
+    Files: source/AYUGens/AY_libayemu/src/*
+    Copyright: V_Soft and Lion 17 static int Lion17_YM_table [32] = /  V_Soft and Lion 17 static int Lion17_AY_table [16] = /  Hacker KAY
+    License: LGPL-2+
+
+Run:
+
+    $ licensecheck -r --copyright source/AYUGens/AY_libayemu/src/
+    source/AYUGens/AY_libayemu/src/ay8912.c: UNKNOWN
+    [Copyright:  V_Soft and Lion 17 static int Lion17_YM_table [32] = /  V_Soft and Lion 17 static int Lion17_AY_table [16] = /  Hacker KAY]
+
+And add this in `fill.copyright.blanks.yml`:
+
+    source/AYUGens/AY_libayemu/src/:
+      skip: '1'
+
+
