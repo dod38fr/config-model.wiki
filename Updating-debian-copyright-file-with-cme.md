@@ -18,7 +18,7 @@ package.
 
 ### Installation
 
-First install [libonfig-model-dpkg-perl](https://packages.qa.debian.org/libc/libconfig-model-dpkg-perl.html) at least at version 2.074.
+First install packages `cme` and [libconfig-model-dpkg-perl](https://packages.qa.debian.org/libc/libconfig-model-dpkg-perl.html) at least at version 2.074.
 
 ### Sorting out skipped files warnings
 
