@@ -42,7 +42,7 @@ These editors are available for the following applications:
   </tr>
   <tr>
     <td> Dpkg files, including control and copyright (aka DEP-5) </td>
-	<td>On available on Debian or Ubuntu in <a href="http://packages.qa.debian.org/libc/libconfig-model-dpkg-perl.html>libconfig-model-dpkg-perl</a> package</td>
+	<td>Only available on Debian or Ubuntu in <a href="http://packages.qa.debian.org/libc/libconfig-model-dpkg-perl.html>libconfig-model-dpkg-perl</a> package</td>
         <td><a href="http://anonscm.debian.org/gitweb/?p=pkg-perl/packages/libconfig-model-dpkg-perl.git">git</a></td>
 	<td> While packaging for Debian, check, fix or edit (most of) debian/* </td>
 	<td> Released  </td>

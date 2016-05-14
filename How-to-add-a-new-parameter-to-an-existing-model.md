@@ -4,7 +4,7 @@ This page explains with an example how to improve an existing model. The techniq
 
 ## What's wrong with OpenSsh model ?
 
-A ssh_config file containing the ControlPersist parameter will trigger an error. This parameter is missing for the OpenSsh model.
+A ssh_config file containing the ControlPersist parameter triggers an error. This parameter is missing for the OpenSsh model.
 
 Let's see how can this be fixed.
 
