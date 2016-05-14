@@ -3,60 +3,57 @@
 These editors are available for the following applications:
 <table>
   <tr>
-    <th>Application</th><th>Perl distrib</th><th>Source</th><th>description</th>
+    <th>Application</th><th>Installation</th><th>description</th>
   </tr>
   <tr>
     <td> Lcdproc </td>
-	<td> in <a href="http://search.cpan.org/dist/Config-Model-LcdProc/">Config::Model::LcdProc</a> </td>
-        <td>Generated with <a href="https://github.com/dod38fr/config-model-lcdproc/blob/master/examples/lcdproc/lcdconf2model.pl">lcdproc model generator</a>. </td>
+	<td>
+        <ul>
+            <li><a href="http://search.cpan.org/dist/Config-Model-LcdProc/">Config::Model::LcdProc</a></li>
+        </ul>
+    Generated with <a href="https://github.com/dod38fr/config-model-lcdproc/blob/master/examples/lcdproc/lcdconf2model.pl">lcdproc model generator</a>. </td>
 	<td> To edit /etc/LCDd.conf  See also this <a href="http://ddumont.wordpress.com/2011/07/03/generate-a-configuration-editor-from-a-config-template-file-with-perl-lcdproc-example/">blog</a>. Also used to <a href="https://wiki.debian.org/PackageConfigUpgrade">upgrade configuration during package upgrade</a> </td>
   </tr>
   <tr>
     <td> Xorg </td>
-    <td> <a href="http://search.cpan.org/dist/Config-Model-Xorg/">config-model-xorg</a> </td>
-    <td> <a href="https://github.com/dod38fr/config-model-xorg/">git</a></td>
+    <td> <a href="http://search.cpan.org/dist/Config-Model-Xorg/">config-model-xorg</a> <a href="https://github.com/dod38fr/config-model-xorg/">git</a></td>
 	<td> configuration model for Xorg. Experimental. Lot of of items are still missing</td>
   </tr>
   <tr>
     <td> OpenSsh </td>
-	<td> <a href="http://search.cpan.org/dist/Config-Model-OpenSsh">config-model-openssh</a> </td>
-        <td><a href="https://github.com/dod38fr/config-model-openssh">git</a></td>
+	<td> <a href="http://search.cpan.org/dist/Config-Model-OpenSsh">config-model-openssh</a><a href="https://github.com/dod38fr/config-model-openssh">git</a></td>
 	<td>Configuration model and editor for ''sshd_config'' and ''ssh_config'' and ''~/.ssh/config'')</td>
   </tr>
   <tr>
     <td> Kerberos </td>
-        <td>none</td>
 	<td> <a href="https://github.com/dod38fr/config-model-kerberos/">git</a> </td>
 	<td> Kerberos model (by Peter Knowles). This project is orphaned and looking for maintainer </td>
   </tr>
   <tr>
     <td> Approx </td>
-	<td> <a href="http://search.cpan.org/dist/Config-Model-Approx/">Config-Model-Approx</a> </td>
-        <td><a href="https://github.com/dod38fr/config-model-approx">git</a></td>
+	<td> <a href="http://search.cpan.org/dist/Config-Model-Approx/">Config-Model-Approx</a> <a href="https://github.com/dod38fr/config-model-approx">git</a></td>
 	<td> configuration model for approx. </td>
   </tr>
   <tr>
     <td> PopularityContest </td>
-	<td> in Config::Model </td>
-        <td><a href="https://github.com/dod38fr/config-model/blob/master/config-model-core/lib/Config/Model/models/PopCon.pl">git</a></td>
+	<td> in Config::Model <a href="https://github.com/dod38fr/config-model/blob/master/config-model-core/lib/Config/Model/models/PopCon.pl">git</a></td>
 	<td> To edit /etc/popularity-contest.conf </td>
   </tr>
   <tr>
     <td> Dpkg files, including control and copyright (aka DEP-5) </td>
-	<td>Only available on Debian or Ubuntu in <a href="http://packages.qa.debian.org/libc/libconfig-model-dpkg-perl.html>libconfig-model-dpkg-perl</a> package</td>
-        <td><a href="http://anonscm.debian.org/gitweb/?p=pkg-perl/packages/libconfig-model-dpkg-perl.git">git</a></td>
+	<td>Only available on Debian or Ubuntu in <a href="http://packages.qa.debian.org/libc/libconfig-model-dpkg-perl.html>libconfig-model-dpkg-perl</a> package
+        <a href="http://anonscm.debian.org/gitweb/?p=pkg-perl/packages/libconfig-model-dpkg-perl.git">git</a></td>
 	<td> While packaging for Debian, check, fix or edit (most of) debian/* </td>
   </tr>
   <tr>
     <td> Fstab </td>
-	<td> in Config::Model </td>
-        <td><a href="https://github.com/dod38fr/config-model/tree/master/config-model-core/lib/Config/Model/models">git</a> </td>
+	<td> in Config::Model <a href="https://github.com/dod38fr/config-model/tree/master/config-model-core/lib/Config/Model/models">git</a> </td>
 	<td> To edit ''/etc/fstab''. Experimental, lots of filesystems are missing  </td>
   </tr>
   <tr>
     <td> Config::Model </td>
-	<td> <a href="http://search.cpan.org/dist/Config-Model-Itself/"> config-model-itself</a> </td>
-        <td><a href="https://github.com/dod38fr/config-model/tree/master/config-model-itself">git</a></td>
+	<td> <a href="http://search.cpan.org/dist/Config-Model-Itself/"> config-model-itself</a> 
+<a href="https://github.com/dod38fr/config-model/tree/master/config-model-itself">git</a></td>
 	<td> This one is a special case: it provides an editor to edit configuration ''model'' (not configuration data). This editor was used to create OpenSsh and PopCon models. </td>
   </tr>
 </table>
