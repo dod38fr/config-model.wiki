@@ -125,6 +125,11 @@ These editors are available for the following applications:
     <th> '''module name''' </th><th> '''description''' </th><th> '''Status'''</th>
   </tr>
   <tr>
+    <td><a href="http://search.cpan.org/dist/App-Cme">App::Cme</a> </td>
+	<td>Provides <a href="http://search.cpan.org/dist/App-Cme/bin/cme">cme</a> command</td>
+	<td> released</td>
+  </tr>
+  <tr>
     <td> <a href="http://search.cpan.org/dist/Config-Model"> config-model</a> </td>
 	<td> core framework that interprets configuration models </td>
 	<td> released</td>
@@ -190,13 +195,18 @@ Comment supported means that comments in configuration files are preserved and s
 	<td> no</td>
   </tr>
   <tr>
-    <td> Approx </td>
-	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model-Approx/"> Config::Model::Backend::Approx::Sshd and Config::Model::Backend::OpenSsh::Ssh</a> </td>
+    <td> OpenSSH client config </td>
+	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model-OpenSsh/lib/Config/Model/Backend/OpenSsh/Ssh.pm">Config::Model::Backend::OpenSsh::Ssh</a> </td>
+	<td> yes</td>
+  </tr>
+  <tr>
+    <td> OpenSSH server config </td>
+	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model-OpenSsh/lib/Config/Model/Backend/OpenSsh/Sshd.pm"> Config::Model::Backend::OpenSsh::Sshd</a> </td>
 	<td> yes</td>
   </tr>
   <tr>
     <td> Approx </td>
-	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model-Approx/"> Config::Model::Backend::Approx</a> </td>
+	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model-Approx/lib/Config/Model/Backend/Approx.pm"> Config::Model::Backend::Approx</a> </td>
 	<td> yes</td>
   </tr>
   <tr>
