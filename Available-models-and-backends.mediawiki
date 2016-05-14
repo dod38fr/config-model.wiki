@@ -6,6 +6,13 @@ These editors are available for the following applications:
     <th>Application</th><th>Perl distrib</th><th>Source</th><th>description</th><th>Status</th>
   </tr>
   <tr>
+    <td> Lcdproc </td>
+	<td> in <a href="http://search.cpan.org/dist/Config-Model-LcdProc/">Config::Model::LcdProc</a> </td>
+        <td>Generated with <a href="https://github.com/dod38fr/config-model-lcdproc/blob/master/examples/lcdproc/lcdconf2model.pl">lcdproc model generator</a>. </td>
+	<td> To edit /etc/LCDd.conf  See also this <a href="http://ddumont.wordpress.com/2011/07/03/generate-a-configuration-editor-from-a-config-template-file-with-perl-lcdproc-example/">blog</a>. Also used to <a href="https://wiki.debian.org/PackageConfigUpgrade">upgrade configuration during package upgrade</a> </td>
+	<td> Beta  </td>
+  </tr>
+  <tr>
     <td> Xorg </td>
     <td> <a href="http://search.cpan.org/dist/Config-Model-Xorg/">config-model-xorg</a> </td>
     <td> <a href="https://github.com/dod38fr/config-model-xorg/">git</a></td>
@@ -46,13 +53,6 @@ These editors are available for the following applications:
         <td><a href="http://anonscm.debian.org/gitweb/?p=pkg-perl/packages/libconfig-model-dpkg-perl.git">git</a></td>
 	<td> While packaging for Debian, check, fix or edit (most of) debian/* </td>
 	<td> Released  </td>
-  </tr>
-  <tr>
-    <td> Lcdproc </td>
-	<td> in <a href="http://search.cpan.org/dist/Config-Model-LcdProc/">Config::Model::LcdProc</a> </td>
-        <td>Generated with <a href="https://github.com/dod38fr/config-model-lcdproc/blob/master/examples/lcdproc/lcdconf2model.pl">lcdproc model generator</a>. </td>
-	<td> To edit /etc/LCDd.conf  See also this <a href="http://ddumont.wordpress.com/2011/07/03/generate-a-configuration-editor-from-a-config-template-file-with-perl-lcdproc-example/">blog</a>. Also used to <a href="https://wiki.debian.org/PackageConfigUpgrade">upgrade configuration during package upgrade</a> </td>
-	<td> Beta  </td>
   </tr>
   <tr>
     <td> Fstab </td>
