@@ -32,6 +32,15 @@ These editors are available for the following applications:
 	<td>Editor and validator of <tt>/etc/ssh/sshd_config</tt>, <tt>ssh_config</tt> and <tt>~/.ssh/config</tt>.</td>
   </tr>
   <tr>
+    <td> <a href="https://freedesktop.org/wiki/Software/systemd/">Systemd</a> </td>
+	<td>
+      cpan: <a href="http://search.cpan.org/dist/Config-Model-Systemd">Config::Model::Systemd</a>
+      <br/>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-systemd-perl">libconfig-model-systemd-perl</a>
+      <br/>git: <a href="https://github.com/dod38fr/config-model-systemd">config-model-systemd</a>
+    </td>
+	<td>Editor and validator of Systemd configuration files.</td>
+  </tr>
+  <tr>
     <td> <a href="https://en.wikipedia.org/wiki/Approx">Approx</a> </td>
 	<td>
       <ul>
