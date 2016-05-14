@@ -9,8 +9,9 @@ These editors are available for the following applications:
     <td> <a href="http://www.lcdproc.org/">Lcdproc</a> </td>
 	<td>
       <ul>
-        <li><a href="http://search.cpan.org/dist/Config-Model-LcdProc/">Config::Model::LcdProc</a></li>
+        <li>cpan: <a href="http://search.cpan.org/dist/Config-Model-LcdProc/">Config::Model::LcdProc</a></li>
         <li>Debian: <a href="https://tracker.debian.org/pkg/lcdproc">lcdproc</a></li>
+         <li>git: <a href="https://github.com/dod38fr/config-model-lcdproc">config-model-lcdproc</a>/li>
       </ul>
     </td>
 	<td> Editor and validator of <tt>/etc/LCDd.conf</tt>.
@@ -22,14 +23,24 @@ These editors are available for the following applications:
     <td> <a href="http://www.openssh.com/">OpenSSH</a> </td>
 	<td>
        <ul>
-         <li><a href="http://search.cpan.org/dist/Config-Model-OpenSsh">Config::Model::OpenSsh</a></li>
+         <li>cpan: <a href="http://search.cpan.org/dist/Config-Model-OpenSsh">Config::Model::OpenSsh</a></li>
          <li>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-openssh-perl">libconfig-model-openssh-perl</a></li>
-         <li><a href="https://github.com/dod38fr/config-model-openssh">config-model-openssh on github</a>/li>
+         <li>git: <a href="https://github.com/dod38fr/config-model-openssh">config-model-openssh</a>/li>
        </ul>
     </td>
-	<td>Editor and validator of ''/etc/ssh/sshd_config'', ''ssh_config'' and ''~/.ssh/config'')</td>
+	<td>Editor and validator of <tt>/etc/ssh/sshd_config</tt>, <tt>ssh_config</tt> and <tt>~/.ssh/config</tt>)</td>
   </tr>
   <tr>
+    <td> <a href="https://en.wikipedia.org/wiki/Approx">Approx</a> </td>
+	<td>
+       <ul>
+         <li>cpan: <a href="http://search.cpan.org/dist/Config-Model-Approx">Config::Model::Approx</a></li>
+         <li>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-approx-perl">libconfig-model-approx-perl</a></li>
+         <li>git: <a href="https://github.com/dod38fr/config-model-approx">config-model-approx</a>/li>
+       </ul>
+    </td>
+	<td>Editor and validator of <tt>/etc/approx/approx.conf</tt></td>
+  </tr>
   <tr>
     <td> Xorg </td>
     <td> <a href="http://search.cpan.org/dist/Config-Model-Xorg/">config-model-xorg</a> <a href="https://github.com/dod38fr/config-model-xorg/">git</a></td>
@@ -38,11 +49,6 @@ These editors are available for the following applications:
     <td> Kerberos </td>
 	<td> <a href="https://github.com/dod38fr/config-model-kerberos/">git</a> </td>
 	<td> Kerberos model (by Peter Knowles). This project is orphaned and looking for maintainer </td>
-  </tr>
-  <tr>
-    <td> Approx </td>
-	<td> <a href="http://search.cpan.org/dist/Config-Model-Approx/">Config-Model-Approx</a> <a href="https://github.com/dod38fr/config-model-approx">git</a></td>
-	<td> configuration model for approx. </td>
   </tr>
   <tr>
     <td> PopularityContest </td>
@@ -58,13 +64,13 @@ These editors are available for the following applications:
   <tr>
     <td> Fstab </td>
 	<td> in Config::Model <a href="https://github.com/dod38fr/config-model/tree/master/config-model-core/lib/Config/Model/models">git</a> </td>
-	<td> To edit ''/etc/fstab''. Experimental, lots of filesystems are missing  </td>
+	<td> To edit <tt>/etc/fstab</tt>. Experimental, lots of filesystems are missing  </td>
   </tr>
   <tr>
     <td> Config::Model </td>
 	<td> <a href="http://search.cpan.org/dist/Config-Model-Itself/"> config-model-itself</a> 
 <a href="https://github.com/dod38fr/config-model/tree/master/config-model-itself">git</a></td>
-	<td> This one is a special case: it provides an editor to edit configuration ''model'' (not configuration data). This editor was used to create OpenSsh and PopCon models. </td>
+	<td> This one is a special case: it provides an editor to edit configuration ''model'' (not configuration data). This editor was used to create Approx and PopCon models. </td>
   </tr>
 </table>
 
@@ -140,8 +146,8 @@ Comment supported means that comments in configuration files are preserved and s
 	<td> no</td>
   </tr>
   <tr>
-    <td> OpenSsh </td>
-	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model-OpenSsh/"> Config::Model::Backend::OpenSsh::Sshd and Config::Model::Backend::OpenSsh::Ssh</a> </td>
+    <td> Approx </td>
+	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model-Approx/"> Config::Model::Backend::Approx::Sshd and Config::Model::Backend::OpenSsh::Ssh</a> </td>
 	<td> yes</td>
   </tr>
   <tr>
