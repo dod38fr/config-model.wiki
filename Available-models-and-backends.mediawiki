@@ -12,8 +12,11 @@ These editors are available for the following applications:
             <li>CPAN: <a href="http://search.cpan.org/dist/Config-Model-LcdProc/">Config::Model::LcdProc</a></li>
             <li>Debian: <a href="https://tracker.debian.org/pkg/lcdproc">lcdproc</a></li>
         </ul>
-	<td> Edit and validate <tt>/etc/LCDd.conf</tt>.  Also used to <a href="https://wiki.debian.org/PackageConfigUpgrade">upgrade configuration during package upgrade</a>
-    on Debian and Ubuntu</td>
+    </td>
+	<td> Edit and validate <tt>/etc/LCDd.conf</tt>.
+        Also used to <a href="https://wiki.debian.org/PackageConfigUpgrade">upgrade configuration during package upgrade</a>
+        on Debian and Ubuntu
+    </td>
   </tr>
   <tr>
     <td> Xorg </td>
