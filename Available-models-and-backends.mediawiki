@@ -118,6 +118,34 @@ These editors are available for the following applications:
   </tr>
 </table>
 
+==Available user interfaces==
+
+<table>
+  <tr>
+    <th> '''UI''' </th><th> '''description''' </th>
+  </tr>
+  <tr>
+    <td><a href="http://search.cpan.org/dist/Config-Model-TkUI/">Config::Model::TkUI</a> </td>
+	<td>Graphical interface based on Perl/Tk.</td>
+  </tr>
+  <tr>
+    <td> <a href="http://search.cpan.org/dist/Config-Model-CursesUI/">Config::Model::CursesUI</a> </td>
+	<td> Curses interface </td>
+  </tr>
+  <tr>
+    <td> <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/TermUI.pm"> Config::Model::TermUI </a> </td>
+	<td>Interactive command line interface </td>
+  </tr>
+  <tr>
+    <td> <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/FuseUI.pm"> Config::Model::FuseUI </a> </td>
+	<td>
+      Interface based on <a href="https://en.wikipedia.org/wiki/Filesystem_in_Userspace">Fuse</a>.
+      Each configuration parameter gets its file, like Linux
+      <a href="http://www.tldp.org/LDP/Linux-Filesystem-Hierarchy/html/proc.html">/proc</a> virtual file system
+    </td>
+  </tr>
+</table>
+
 ==Available framework modules==
 
 <table>
