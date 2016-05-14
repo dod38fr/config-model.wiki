@@ -9,9 +9,11 @@ These editors are available for the following applications:
   <tr>
     <td> <a href="http://www.lcdproc.org/">Lcdproc</a> </td>
 	<td>
-      cpan: <a href="http://search.cpan.org/dist/Config-Model-LcdProc/">Config::Model::LcdProc</a>
-      <br/>Debian: <a href="https://tracker.debian.org/pkg/lcdproc">lcdproc</a>
-      <br/>git: <a href="https://github.com/dod38fr/config-model-lcdproc">config-model-lcdproc</a>
+      <ul>
+        <li>cpan: <a href="http://search.cpan.org/dist/Config-Model-LcdProc/">Config::Model::LcdProc</a></li>
+        <li>Debian: <a href="https://tracker.debian.org/pkg/lcdproc">lcdproc</a></li>
+        <li>git: <a href="https://github.com/dod38fr/config-model-lcdproc">config-model-lcdproc</a></li>
+      </ul>
     </td>
 	<td> Editor and validator of <tt>/etc/LCDd.conf</tt>.
       Also used to <a href="https://wiki.debian.org/PackageConfigUpgrade">upgrade configuration during package upgrade</a>
@@ -21,26 +23,32 @@ These editors are available for the following applications:
   <tr>
     <td> <a href="http://www.openssh.com/">OpenSSH</a> </td>
 	<td>
-      cpan: <a href="http://search.cpan.org/dist/Config-Model-OpenSsh">Config::Model::OpenSsh</a>
-      <br/>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-openssh-perl">libconfig-model-openssh-perl</a>
-      <br/>git: <a href="https://github.com/dod38fr/config-model-openssh">config-model-openssh</a>
+      <ul>
+        <li>cpan: <a href="http://search.cpan.org/dist/Config-Model-OpenSsh">Config::Model::OpenSsh</a></li>
+        <li>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-openssh-perl">libconfig-model-openssh-perl</a></li>
+        <li>git: <a href="https://github.com/dod38fr/config-model-openssh">config-model-openssh</a></li>
+      </ul>
     </td>
 	<td>Editor and validator of <tt>/etc/ssh/sshd_config</tt>, <tt>ssh_config</tt> and <tt>~/.ssh/config</tt>.</td>
   </tr>
   <tr>
     <td> <a href="https://en.wikipedia.org/wiki/Approx">Approx</a> </td>
 	<td>
-      cpan: <a href="http://search.cpan.org/dist/Config-Model-Approx">Config::Model::Approx</a>
-      <br/>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-approx-perl">libconfig-model-approx-perl</a>
-      <br/>git: <a href="https://github.com/dod38fr/config-model-approx">config-model-approx</a>
+      <ul>
+        <li>cpan: <a href="http://search.cpan.org/dist/Config-Model-Approx">Config::Model::Approx</a></li>
+        <li>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-approx-perl">libconfig-model-approx-perl</a></li>
+        <li>git: <a href="https://github.com/dod38fr/config-model-approx">config-model-approx</a></li>
+      </ul>
     </td>
 	<td>Editor and validator of <tt>/etc/approx/approx.conf</tt></td>
   </tr>
   <tr>
     <td><a href="https://wiki.debian.org/Packaging">Debian package files</a></td>
 	<td>
-      Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-dpkg-perl">libconfig-model-dpkg-perl</a>
-      <br/>git: <a href="https://anonscm.debian.org/cgit/pkg-perl/packages/libconfig-model-dpkg-perl.git">libconfig-model-dpkg-perl</a>
+      <ul>
+        <li>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-dpkg-perl">libconfig-model-dpkg-perl</a></li>
+        <li>git: <a href="https://anonscm.debian.org/cgit/pkg-perl/packages/libconfig-model-dpkg-perl.git">libconfig-model-dpkg-perl</a></li>
+      </ul>
     </td>
 	<td>
       Editor and validator of (most of) files in Debian source package directory.
@@ -50,21 +58,25 @@ These editors are available for the following applications:
   <tr>
     <td> <a href="http://popcon.debian.org/">Debian Popularity Contest</a> </td>
 	<td>
-      
-      cpan: within <a href="http://search.cpan.org/dist/Config-Model">Config::Model</a>.
-      See <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/models/PopCon.pod">doc</a>
-      
-      <br/>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-perl">libconfig-model-perl</a>
-      <br/>git: <a href="https://github.com/dod38fr/config-model/blob/master/lib/Config/Model/models/PopCon.pl">within libconfig-model-perl</a>
+      <ul>
+        <li>
+          cpan: within <a href="http://search.cpan.org/dist/Config-Model">Config::Model</a>.
+          See <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/models/PopCon.pod">doc</a>
+        </li>
+        <li>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-perl">libconfig-model-perl</a></li>
+        <li>git: <a href="https://github.com/dod38fr/config-model/blob/master/lib/Config/Model/models/PopCon.pl">within libconfig-model-perl</a></li>
+      </ul>
 	</td>
 	<td>Editor and validator of <tt>/etc/popularity-contest.conf</tt></td>
   </tr>
   <tr>
     <td> Config::Model (dogfooding)</td>
 	<td>
-      cpan: <a href="http://search.cpan.org/dist/Config-Model-Itself">Config::Model::Itself</a>
-      <br/>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-itself-perl">libconfig-model-itself-perl</a>
-      <br/>git: <a href="https://github.com/dod38fr/config-model-itself">config-model-itself</a>
+      <ul>
+        <li>cpan: <a href="http://search.cpan.org/dist/Config-Model-Itself">Config::Model::Itself</a></li>
+        <li>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-itself-perl">libconfig-model-itself-perl</a></li>
+        <li>git: <a href="https://github.com/dod38fr/config-model-itself">config-model-itself</a></li>
+      </ul>
     </td>
 	<td> This one is a special case: it provides a graphical editor to edit configuration ''model'' (not configuration data).
       See this <a href="https://github.com/dod38fr/config-model/wiki/How-to-add-a-new-parameter-to-an-existing-model">example</a>
@@ -73,28 +85,34 @@ These editors are available for the following applications:
   <tr>
     <td> <a href="https://en.wikipedia.org/wiki/Fstab">Fstab</a> </td>
 	<td>
-      
-      cpan: within <a href="http://search.cpan.org/dist/Config-Model">Config::Model</a>.
-      See <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/models/Fstab.pod">doc</a>
-      
-      <br/>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-perl">libconfig-model-perl</a>
-      <br/>git: <a href="https://github.com/dod38fr/config-model/blob/master/lib/Config/Model/models/Fstab.pl">within libconfig-model-perl</a>
+      <ul>
+        <li>
+          cpan: within <a href="http://search.cpan.org/dist/Config-Model">Config::Model</a>.
+          See <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/models/Fstab.pod">doc</a>
+        </li>
+        <li>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-perl">libconfig-model-perl</a></li>
+        <li>git: <a href="https://github.com/dod38fr/config-model/blob/master/lib/Config/Model/models/Fstab.pl">within libconfig-model-perl</a></li>
+      </ul>
 	</td>
 	<td> Editor and validator <tt>/etc/fstab</tt>. Experimental, lots of filesystems are missing.</td>
   </tr>
   <tr>
     <td> <a href="https://www.x.org/wiki/">Xorg</a> </td>
 	<td>
-      cpan: <a href="http://search.cpan.org/dist/Config-Model-Xorg">Config::Model::Xorg</a>
-      <br/>git: <a href="https://github.com/dod38fr/config-model-xorg">config-model-xorg</a>
+      <ul>
+        <li>cpan: <a href="http://search.cpan.org/dist/Config-Model-Xorg">Config::Model::Xorg</a></li>
+        <li>git: <a href="https://github.com/dod38fr/config-model-xorg">config-model-xorg</a></li>
+      </ul>
     </td>
 	<td>Editor and validator of <tt>/etc/X11/xorg.conf</tt>. Experimental/stale. Lot of of items are still missing</td>
   </tr>
   <tr>
     <td> <a href="http://web.mit.edu/kerberos/">Kerberos</a> </td>
     <td>
-      cpan: <a href="http://search.cpan.org/dist/Config-Model-Xorg">Config::Model::Xorg</a>
-      <br/>git: <a href="https://github.com/dod38fr/config-model-kerberos">config-model-kerberos</a>
+      <ul>
+        <li>cpan: <a href="http://search.cpan.org/dist/Config-Model-Xorg">Config::Model::Xorg</a></li>
+        <li>git: <a href="https://github.com/dod38fr/config-model-kerberos">config-model-kerberos</a></li>
+      </ul>
     </td>
     <td> Kerberos model (contribured by Peter Knowles). This project is orphaned and looking for maintainer </td>
   </tr>
