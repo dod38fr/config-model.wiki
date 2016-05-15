@@ -34,9 +34,11 @@ These editors are available for the following applications:
   <tr>
     <td> <a href="https://freedesktop.org/wiki/Software/systemd/">Systemd</a> </td>
 	<td>
-      cpan: <a href="http://search.cpan.org/dist/Config-Model-Systemd">Config::Model::Systemd</a>
-      <br/>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-systemd-perl">libconfig-model-systemd-perl</a>
-      <br/>git: <a href="https://github.com/dod38fr/config-model-systemd">config-model-systemd</a>
+      <ul>
+        <li>cpan: <a href="http://search.cpan.org/dist/Config-Model-Systemd">Config::Model::Systemd</a></li>
+        <li>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-systemd-perl">libconfig-model-systemd-perl</a></li>
+        <li>git: <a href="https://github.com/dod38fr/config-model-systemd">config-model-systemd</a></li>
+      </ul>
     </td>
 	<td>Editor and validator of Systemd configuration files.</td>
   </tr>
