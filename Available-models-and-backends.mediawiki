@@ -121,7 +121,6 @@ These editors are available for the following applications:
     <td> <a href="http://web.mit.edu/kerberos/">Kerberos</a> </td>
     <td>
       <ul>
-        <li>cpan: <a href="http://search.cpan.org/dist/Config-Model-Xorg">Config::Model::Xorg</a></li>
         <li>git: <a href="https://github.com/dod38fr/config-model-kerberos">config-model-kerberos</a></li>
       </ul>
     </td>
