@@ -117,8 +117,7 @@ If you have trouble running the graphical interface, you can use
 a shell like interface by running `cme shell systemd-user` command:
 
 ```
-$ cme shell systemd-user
-$ cme shell systemd-user 
+$ cme shell systemd-user [return]
 cme: using Systemd model
  >:$ ls [return]
 service socket
