@@ -24,9 +24,9 @@ Run
     cpanm Config::Model::TkUI
 
 ## Usage
-### Checking your configuration
+### Checking user configuration
 
-Simply run `cme check systemd-user`:
+Run `cme check systemd-user`:
 ```
 $ cme check systemd-user
 cme: using Systemd model
@@ -35,8 +35,10 @@ checking data
 check done
 ```
 
-This command can also be run as root to check Systemd configuration
-located in `/etc/systemd/system/`:
+### Checking system configuration
+
+`cme` command can also be run as root to check Systemd configuration
+which is located in `/etc/systemd/system/`:
 
 ```
 $ cme check systemd
@@ -46,8 +48,8 @@ checking data
 check done
 ```
 
-The `edit` `modify` and `shell` commands described below can be
-applied the same way to `systemd`.
+The `edit` `modify` and `shell` commands described below for
+`systemd-user` can be applied the same way to `systemd`.
 
 ### Editing your configuration with a graphical interface
 
@@ -56,14 +58,17 @@ Once you run `cme edit systemd-user`, you will see a window like:
 ![TkUI main screenshot](images/cme-systemd/user-001.jpg)
 
 Most of you configuration will probably be in the `service`
-section. This section is open in he screenshot above. It contains user
-service defined in `.config/systemd/user/` and in
-`/usr/lib/systemd/user/`. The service defined in the latter directory
-can be overridden by files in `.config/systemd/user/`. `cme` offers
-the possibility to override the settings done in this file. This will
-be detailed later.
+section. This section is shown in the screenshot above. It contains user
+services defined in global
+`/usr/lib/systemd/user/` and in local `~/.config/systemd/user/`.
+The services defined in the global directory
+can be overridden by files defined in the local directory.
 
-Let's edit the following service file through `cme`:
+With `cme`, you don't have to worry where the service files are
+stored.  `cme` offers the possibility to override the global settings
+with local settings. This will be detailed later.
+
+Let's edit the following example of a service file through `cme`:
 ```
 $ cat ~/.local/share/systemd/user/free-imap-tunnel@.service
 [Unit]
@@ -87,19 +92,19 @@ configuration values:
 
 The image above shows the parameters set up by user for the service
 (highlighted by the green arrow):
-* the Unit descriptiom
+* the Unit description
 * the parameter `StandardInput`
 * the list of command to execute (`ExecStart`)
 
-`Install` does not show any value because no parameter was set. The
-right part of the window shows the available parameter (after a
-double-click on `Install`). Parameters of `Install` can be edited
+`Install` does not show any value because no parameter was set. Once
+you double-click on `Install`, `cme` show the available parameters in
+the right part of the window. Parameters of `Install` can be edited
 there.
 
 The green arrow means that the value is different from the default
 value.
 
-To change a value (e.g. `StandardInput`), you can:
+To change a value (e.g. `StandardInput`), you:
 * double-click on `StandardInput` (right-click has the same effect)
 * click on any value in the "Edit value" widget
 * click on `store` button
@@ -168,7 +173,7 @@ $
 ```
 
 
-For more details, see the documentation on [available commands](http://search.cpan.org/perldoc?Config%3A%3AModel%3A%3ASimpleUI#USER_COMMAND_SYNTAX)
+For more details, see the documentation on [available cme shell commands](http://search.cpan.org/perldoc?Config%3A%3AModel%3A%3ASimpleUI#USER_COMMAND_SYNTAX)
 
 ## common tasks with cme command line
 
@@ -176,9 +181,9 @@ For more details, see the documentation on [available commands](http://search.cp
 
 Not yet provided. Unlike Ssh model, Systemd model currently contains
 no provision to upgrade older Systemd configuration because the author
-is not aware yet of such a need. Feel free to
+is not aware of such a need. Feel free to
 [log a bug on github](https://github.com/dod38fr/config-model-systemd/issues) 
-for missing upgrade capabilities.
+to require upgrade capabilities.
 
 ### modification of configuration 
 
@@ -193,12 +198,13 @@ Changes applied to systemd-user configuration:
 - service:"free-imap-tunnel@" Unit Description: 'Tunnel IMAPS connections to Free with System-d' -> 'Tunnel IMAPS connections to Free with Systemd'
 ```
 
-The command used after `systemd-user` follows the syntax described in Config::Model::Loader documentation.
+The command used after `systemd-user` follows the syntax described in
+[Config::Model::Loader](http://search.cpan.org/dist/Config-Model/lib/Config/Model/Loader.pm#load_string_syntax) documentation.
 
 ## In a Perl program
 
 Starting from
-[Config::Model](http://search.cpan.org/dist/Config-Model/) 2.086, the
+[Config::Model](http://search.cpan.org/dist/Config-Model/) 2.086,
 `cme()` function can be used to modify Systemd configuration:
 
 ```
@@ -209,4 +215,4 @@ use Config::Model qw/cme/;
 cme('systemd-user)->modify('service:"free-imap-tunnel@" Unit Description="Tunnel IMAPS connections to Free with Systemd"');
 ```
 
-For more details, see [Systemd and cme documentation](http://search.cpan.org/~ddumont/Config-Model-Systemd-0.006/lib/Config/Model/Systemd.pm#Use_in_Perl_program).
+For more details, see [Systemd and cme documentation](http://search.cpan.org/dist/Config-Model-Systemd/lib/Config/Model/Systemd.pm#Use_in_Perl_program).
