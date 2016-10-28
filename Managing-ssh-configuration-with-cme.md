@@ -1,5 +1,5 @@
 
-This page explains how to use [cme]( http://search.cpan.org/dist/App-Cme/bin/cme) to manage ssh user configuration. E.g. the file `~/.ssh/config`. More details on cme and its GUI are given in this [page](../Using cme).
+This page explains how to use [cme]( http://search.cpan.org/dist/App-Cme/bin/cme) to manage ssh configuration. `cme` supports user ssh configuration (i.e. `~/.ssh/config`) or system sshd configuration (i.e. `/etc/ssh/sshd_config`).
 
 ## Installation
 ### Debian/Ubuntu
@@ -144,4 +144,11 @@ Changes applied to ssh configuration:
 ```
 
 The command used after `ssh` follows the syntax described in Config::Model::Loader documentation.
+
+## More information
+
+* [cme documentation](../Using cme).
+* [how to update OpenSsh model](How-to-add-a-new-parameter-to-an-existing-model)
+* [source code](https://github.com/dod38fr/config-model-openssh)
+* [other applications supported by cme](Available-models-and-backends)
 
