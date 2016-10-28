@@ -147,7 +147,7 @@ The command used after `ssh` follows the syntax described in Config::Model::Load
 
 ## More information
 
-* [cme documentation](../Using cme).
+* [cme documentation](Using-cme).
 * [how to update OpenSsh model](How-to-add-a-new-parameter-to-an-existing-model)
 * [source code](https://github.com/dod38fr/config-model-openssh)
 * [other applications supported by cme](Available-models-and-backends)
