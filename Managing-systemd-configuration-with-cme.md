@@ -1,8 +1,7 @@
 
 This page explains how to use
-[cme]( http://search.cpan.org/dist/App-Cme/bin/cme) to manage Systemd user configuration.
-E.g. user Systemd configuration files located`~/.config/systemd/user`.
-More details on cme and its GUI are given in this [page](../Using cme).
+[cme]( http://search.cpan.org/dist/App-Cme/bin/cme) to manage Systemd user configuration,
+i.e. how to sue `cme` to update user Systemd configuration files located in `~/.config/systemd/user`.
 
 ## Installation
 ### Debian/Ubuntu
@@ -57,7 +56,7 @@ Once you run `cme edit systemd-user`, you will see a window like:
 
 ![TkUI main screenshot](images/cme-systemd/user-001.jpg)
 
-Most of you configuration will probably be in the `service`
+Most of your configuration will probably be in the `service`
 section. This section is shown in the screenshot above. It contains user
 services defined in global
 `/usr/lib/systemd/user/` and in local `~/.config/systemd/user/`.
