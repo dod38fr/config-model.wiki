@@ -2,7 +2,7 @@
 
 The command `cme update dpkg-copyright` relies on `licensecheck` to
 mine source files to extract copyright and license
-information. Unfortunately, the result can be lackluster:
+information. It often does a good job, but sometimes, the result needs to be improved:
 
 * some file types are not known by licensecheck
 * some files do not contain information
