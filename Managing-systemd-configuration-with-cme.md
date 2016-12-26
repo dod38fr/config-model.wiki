@@ -1,7 +1,7 @@
 
 This page explains how to use
 [cme]( http://search.cpan.org/dist/App-Cme/bin/cme) to manage Systemd user configuration,
-i.e. how to sue `cme` to update user Systemd configuration files located in `~/.config/systemd/user`.
+i.e. how to use `cme` to update user Systemd configuration files located in `~/.config/systemd/user`.
 
 ## Installation
 ### Debian/Ubuntu
