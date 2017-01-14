@@ -45,7 +45,7 @@ These editors are available for the following applications:
     </td>
 	<td>
         Editor and validator of Systemd configuration files.
-        <a href="https://github.com/dod38fr/config-model/wiki/Managing-systemd-configuration-with-cme">Usage</a>, <a href="https://ddumont.wordpress.com/tag/systemd/">blogs</a>
+        See <a href="https://github.com/dod38fr/config-model/wiki/Managing-systemd-configuration-with-cme">usage</a> and <a href="https://ddumont.wordpress.com/tag/systemd/">blogs</a>
     </td>
   </tr>
   <tr>
