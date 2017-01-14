@@ -17,7 +17,7 @@ These editors are available for the following applications:
     </td>
 	<td> Editor and validator of <tt>/etc/LCDd.conf</tt>.
       Also used to <a href="https://wiki.debian.org/PackageConfigUpgrade">upgrade configuration during package upgrade</a>
-      on Debian and Ubuntu
+      on Debian and Ubuntu. See <a href="https://github.com/dod38fr/config-model/wiki/Managing-Lcdproc-configuration-with-cme">usage</a> and <a href="https://ddumont.wordpress.com/tag/lcdproc/">blogs</a>
     </td>
   </tr>
   <tr>
@@ -29,7 +29,10 @@ These editors are available for the following applications:
         <li>git: <a href="https://github.com/dod38fr/config-model-openssh">config-model-openssh</a></li>
       </ul>
     </td>
-	<td>Editor and validator of <tt>/etc/ssh/sshd_config</tt>, <tt>ssh_config</tt> and <tt>~/.ssh/config</tt>.</td>
+	<td>
+        Editor and validator of <tt>/etc/ssh/sshd_config</tt>, <tt>ssh_config</tt> and <tt>~/.ssh/config</tt>.
+        See <a href="https://github.com/dod38fr/config-model/wiki/Managing-ssh-configuration-with-cme">usage</a> and <a href="https://ddumont.wordpress.com/tag/openssh/">blogs</a>
+    </td>
   </tr>
   <tr>
     <td> <a href="https://freedesktop.org/wiki/Software/systemd/">Systemd</a> </td>
@@ -40,7 +43,10 @@ These editors are available for the following applications:
         <li>git: <a href="https://github.com/dod38fr/config-model-systemd">config-model-systemd</a></li>
       </ul>
     </td>
-	<td>Editor and validator of Systemd configuration files.</td>
+	<td>
+        Editor and validator of Systemd configuration files.
+        <a href="https://github.com/dod38fr/config-model/wiki/Managing-systemd-configuration-with-cme">Usage</a>, <a href="https://ddumont.wordpress.com/tag/systemd/">blogs</a>
+    </td>
   </tr>
   <tr>
     <td> <a href="https://en.wikipedia.org/wiki/Approx">Approx</a> </td>
@@ -51,7 +57,9 @@ These editors are available for the following applications:
         <li>git: <a href="https://github.com/dod38fr/config-model-approx">config-model-approx</a></li>
       </ul>
     </td>
-	<td>Editor and validator of <tt>/etc/approx/approx.conf</tt></td>
+	<td>
+        Editor and validator of <tt>/etc/approx/approx.conf</tt>
+    </td>
   </tr>
   <tr>
     <td><a href="https://wiki.debian.org/Packaging">Debian package files</a></td>
@@ -63,7 +71,7 @@ These editors are available for the following applications:
     </td>
 	<td>
       Editor and validator of (most of) files in Debian source package directory.
-      See <a href="https://github.com/dod38fr/config-model/wiki/Managing-Debian-packages-with-cme">doc</a>
+      See <a href="https://github.com/dod38fr/config-model/wiki/Managing-Debian-packages-with-cme">usage</a>
     </td>
   </tr>
   <tr>
@@ -104,7 +112,7 @@ These editors are available for the following applications:
       </ul>
     </td>
 	<td> This one is a special case: it provides a graphical editor to edit configuration ''model'' (not configuration data).
-      See this <a href="https://github.com/dod38fr/config-model/wiki/How-to-add-a-new-parameter-to-an-existing-model">example</a>
+      See this <a href="https://github.com/dod38fr/config-model/wiki/How-to-add-a-new-parameter-to-an-existing-model">example</a>.
     </td>
   </tr>
   <tr>
