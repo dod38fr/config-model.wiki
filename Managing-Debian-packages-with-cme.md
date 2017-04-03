@@ -336,7 +336,7 @@ You can also improve the Dpkg functionality:
 
 *   In the cloned repository:
 
-        config-model-edit -model Dpkg
+        cme meta edit Dpkg
 
 For more information on how to modify a model, please read:
 * [How to add a new parameter - OpenSsh example](https://github.com/dod38fr/config-model/wiki/How-to-add-a-new-parameter-to-an-existing-model)
