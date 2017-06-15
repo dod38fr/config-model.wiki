@@ -1,7 +1,5 @@
 ## Updating debian copyright file with cme ##
 
-### Why ###
-
 In my opinion, creating and maintaining Debian copyright file is the
 most boring task required to create a Debian package. Unfortunately,
 this file is also one of the most important of a package: it specifies
