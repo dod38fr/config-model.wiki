@@ -1,17 +1,46 @@
 ## Updating debian copyright file with cme ##
 
+### Why ###
+
+In my opinion, creating and maintaining Debian copyright file is the
+most boring task required to create a Debian package. Unfortunately,
+this file is also one of the most important of a package: it specifies
+some legal aspect regarding the use of the software.
+
+Debian copyright file is scrutinized by ftp masters gatekeepers when
+accepting a new package in Debian project: this file must accurately
+describe the copyright and licenses of all files of a source package,
+preferably using a specific syntax. (Kudos to the ftp-masters team:
+reading copyright files must be even more boring than writing them).
+
+The content of the copyright file must reflect accurately the license
+of all files. This license is often specified in the comments of a
+source files. The licensecheck command is able to scan sources files
+and reports the copyright and licenses declared in there. But it does
+not summarize this information: a copyright line is generated for each
+file of a package.
+
+Hence a lot of work is still required to get a proper
+`debian/copyright` file.
+
+The command `cme update dpkg-copyright` aims to make this task much
+easier. When run, the `debian/copyright` file is created or updated:
+
+* copyright are coalesced when possible (i.e. 2001,2002,2003-2005 is changed to 2001-2005)
+* file entries same copyright owner and license are grouped, group of files may be represented with a wild card (`*`)
+* license text is filled with actual text for the most popular licenses
+
 The command `cme update dpkg-copyright` relies on `licensecheck` to
 mine source files to extract copyright and license
 information. It often does a good job, but sometimes, the result needs to be improved:
 
-* some file types are not known by licensecheck
+* some file types are unexpected
 * some files do not contain information
-* some files are not parsed correctly and the legal information
-contain garbage,
+* some files are not parsed correctly and the legal information contain garbage,
 
 Let's see how to improve the results.
 
-For what it's worth, the examples shown are coming from `moarvm`
+For what it's worth, the examples shown below are coming from `moarvm`
 package.
 
 ## Getting started
@@ -106,9 +135,7 @@ files:
     You may want to add a line in debian/fill.copyright.blanks.yml
 
 Information may be missing because the source file does not contain
-information or because `licensecheck` failed to parse the file. (in
-the latter case, you can create a bug against
-devscripts package](https://bugs.debian.org/cgi-bin/pkgreport.cgi?pkg=devscripts) )
+information or because `licensecheck` failed to parse the file.
 
 For each file, you'll have to read the file and use your best judgment
 to either ignore the file or provide missing information.
@@ -158,14 +185,14 @@ First, make sure that your current `copyright` file is archived in
 your VCS (be it git, svn or whatever).
 
 Then `cme update dpkg-copyright`. Using the content of the source files, this
-command will:
+command:
 
-* update copyright and license information in existing entries
-* remove entries of removed files or directories
-* add license text as needed (for known licenses)
+* updates copyright and license information in existing entries
+* removes entries of removed files or directories
+* adds license text as needed (for known licenses)
 
 Once this command is run, you must check the result and complete any
-missing information (e.g. license text of unknonw licenses).
+missing information (e.g. license text of unknown licenses).
 
 ### Fixing wrong entries
 
@@ -246,4 +273,10 @@ And add this in `fill.copyright.blanks.yml`:
     source/AYUGens/AY_libayemu/src/:
       skip: '1'
 
+## More information
+
+See:
+
+* [Improving creation of debian copyright file](https://ddumont.wordpress.com/2015/04/05/improving-creation-of-debian-copyright-file/)
+* [Improving update of existing debian/copyright file](https://ddumont.wordpress.com/2015/05/31/improving-update-of-existing-debiancopyright-file/)
 
