@@ -161,7 +161,8 @@ Most of the warnings can be automatically fixed with:
     cme fix dpkg
 
 Once caveat though: cme imposes an ordering of fields which matches
-the order of Debian documentation. The first time you use this command
+the order of Debian documentation (except for control file).
+The first time you use this command
 may result in a diff bigger than you expected. You can mitigate this
 problem by running first `cme modify dpkg -save` (with cme 1.008). This command
 re-orders the content of the files, but it may also fill-in default
@@ -202,14 +203,25 @@ If you don't like the above comment, you can also remove it:
 
     cme modify dpkg-copyright 'Comment~'
 
+In all cases, you can use the `-verbose` option to see what the
+`modify` command is doing to the files:
+
+    cme  modify dpkg-copyright 'Comment~' --verbose
+    command 'Comment~': Deleting leaf 'Comment'.
+
+    Changes applied to dpkg-copyright configuration:
+    - Comment deleted value: 'bson files uses headers from yajl which are not part of the [...]'
+
 Other operations on simple parameters (aka "leaf" parameters) are possible. See
 [leaf operation doc](https://metacpan.org/pod/Config::Model::Loader#leaf-operation1)
 
-More examples are documented in Config::Model::Dpkg man page.
+More examples are documented in
+[Config::Model::Dpkg](https://manpages.debian.org/stretch/libconfig-model-dpkg-perl/Config::Model::Dpkg.3pm.en.html)
+man page.
 
 Modification of items like `Uploaders` is slightly more complicated
 since this parameter is a list. Operation on a list are usually done
-using a numeric index but that's not very pratical. Let's see other
+using a numeric index but that's not very practical. Let's see other
 ways.
 
 First example, let's add yourself to the list of uploaders. This is taken care
@@ -349,4 +361,20 @@ For more information on what is a model:
 In case of issues, please:
 * send a mail to debian-perl mailing list
 * contact me on #perl channel on debian IRC.
+
+### Bugs
+
+#### Formatting
+
+cme imposes some formatting when saving files:
+
+* lists are displayed one item per line and indented according to the field name
+* fields are re-ordered according to the documentation (except for control file)
+
+cme no longer imposes an ordering on the fields of the control file.
+
+#### Comments
+
+cme uses heuristic to attach comments to specific fields. It may get this wrong and attach comments
+to the wrong field. This may be confusing when fields are re-ordered.
 
