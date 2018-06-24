@@ -216,7 +216,7 @@ Other operations on simple parameters (aka "leaf" parameters) are possible. See
 [leaf operation doc](https://metacpan.org/pod/Config::Model::Loader#leaf-operation1)
 
 More examples are documented in
-[Config::Model::Dpkg](https://manpages.debian.org/stretch/libconfig-model-dpkg-perl/Config::Model::Dpkg.3pm.en.html)
+[Config::Model::Dpkg](https://manpages.debian.org/unstable/libconfig-model-dpkg-perl/Config::Model::Dpkg.3pm.en.html)
 man page.
 
 Modification of items like `Uploaders` is slightly more complicated
