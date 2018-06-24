@@ -150,7 +150,7 @@ If you're interested only in checking or updating debian copyright file
 
     cme check dpkg-copyright
 
-Liekwise, all the package files can be checked with:
+Likewise, all the package files can be checked with:
 
     cme check dpkg
 
@@ -176,7 +176,7 @@ copyright file:
 
     cme update dpkg-copyright
 
-Currenrly, only `debian/copyright` file is modified during update. The
+Currently, only `debian/copyright` file is modified during update. The
 command `cme update dpkg` will achieve the same result.
 
 Update results can be improved by tweaking some files in `debian` directory.
@@ -249,8 +249,8 @@ list of uploaders with either:
 Some other parameters like `binary` in control file are actually based
 on a hash. The binary package name is a key of this hash. Likewise the
 name of a patch if the key of "patches" hash. For instance, you can
-use one of these command to set up Debian bug number in a patch whole
-file is named `fix-debxi`:
+use one of these command to set up Debian bug number in a patch whose
+file is named `fix-debci`:
 
     cme modify dpkg-patches 'patches:fix-debci Bug-Debian:="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=785528"'
     cme modify dpkg-patch fix-debci 'Bug-Debian:="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=785528"'
@@ -276,7 +276,7 @@ debian files:
 See also [Config::Model::Dpkg man page on Debian](http://manpages.debian.org/cgi-bin/man.cgi?query=Config%3A%3AModel%3A%3ADpkg&apropos=0&sektion=0&manpath=Debian+unstable+sid&format=html&locale=en).
 
 The following examples sorts the dependency list in all binary
-packages. By deafult, `cme` saves a file only if the semantic content
+packages. By default, `cme` saves a file only if the semantic content
 has changed. Sorting a list is not such a change, so the `-save`
 option must be used to force `cme` to save the file.
 
@@ -297,7 +297,7 @@ text with the original license:
     cme fusefs dpkg-copyright -fuse-dir myfuse/
     diff expat.txt myfuse/License/Expat/text
 
-You can use your favorite editor to modify the license text:
+You can use your favourite editor to modify the license text:
 
     emacs myfuse/License/Expat/text
 
