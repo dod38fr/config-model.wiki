@@ -181,7 +181,7 @@ Currently, only `debian/copyright` file is modified during update. The
 command `cme update dpkg` will achieve the same result.
 
 Update results can be improved by tweaking some files in `debian` directory.
-See [Updating debian copyright file with cme].
+See [Updating debian copyright file with cme](https://github.com/dod38fr/config-model/wiki/Updating-debian-copyright-file-with-cme).
 
 ## Cme command line
 
