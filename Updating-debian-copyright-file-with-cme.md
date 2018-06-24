@@ -5,7 +5,7 @@ most boring task required to create a Debian package. Unfortunately,
 this file is also one of the most important of a package: it specifies
 some legal aspect regarding the use of the software.
 
-Debian copyright file is scrutinized by ftp masters gatekeepers when
+Debian copyright file is scrutinised by ftp masters gatekeepers when
 accepting a new package in Debian project: this file must accurately
 describe the copyright and licenses of all files of a source package,
 preferably using a specific syntax. (Kudos to the ftp-masters team:
@@ -15,7 +15,7 @@ The content of the copyright file must reflect accurately the license
 of all files. This license is often specified in the comments of a
 source files. The licensecheck command is able to scan sources files
 and reports the copyright and licenses declared in there. But it does
-not summarize this information: a copyright line is generated for each
+not summarise this information: a copyright line is generated for each
 file of a package.
 
 Hence a lot of work is still required to get a proper
@@ -63,7 +63,7 @@ will probably issue a lot of messages like:
 These warnings are shown by `licensecheck` when a file type is not
 parsed. This may usual expected for files like `config.guess` or
 `README.source`, but is definitely a problem for `lua` or assembly
-files (`s` or `asm` suffixes). In the first case, we want to suppres
+files (`s` or `asm` suffixes). In the first case, we want to suppress
 the warning. In the latter case, we want to force licensecheck to
 parse the files.
 
@@ -101,7 +101,7 @@ silently skipped. You should edit a similar file until the list if
 skipped files shown by `scan-copyrights` is reduced to a reasonable
 size (or empty, depending of your definition of "reasonable").
 
-You can edit this YAML file with your favorite editor.
+You can edit this YAML file with your favourite editor.
 
 You can also use the GUI provided by `cme edit dpkg`:
 
@@ -135,7 +135,7 @@ files:
 Information may be missing because the source file does not contain
 information or because `licensecheck` failed to parse the file.
 
-For each file, you'll have to read the file and use your best judgment
+For each file, you'll have to read the file and use your best judgement
 to either ignore the file or provide missing information.
 
 The missing information can be specified in
@@ -164,11 +164,11 @@ a special instruction to skip the file). For instance:
     src/gc/debug.h:
       skip: '1'
 
-Note that these entries are handled as defailt values, they will
+Note that these entries are handled as default values, they will
 always be superseded by information found in files (which may happen
 when the package is upgraded.
 
-As before, you can edit edit this file with your favorite editor or
+As before, you can edit edit this file with your favourite editor or
 with `cme edit dpkg`.
 
 For more information, please see  section "Filling the blanks" of [Dpkg::Copyright::Scanner man page](http://manpages.debian.org/cgi-bin/man.cgi?query=Dpkg%3A%3ACopyright%3A%3AScanner&apropos=0&sektion=0&manpath=Debian+unstable+sid&format=html&locale=en).
@@ -194,7 +194,7 @@ missing information (e.g. license text of unknown licenses).
 
 ### Fixing wrong entries
 
-Despites the precautions taken above, some entries may still have
+Despite the precautions taken above, some entries may still have
 wrong information. Either:
 
 * missing license text or comment
@@ -224,7 +224,7 @@ You may add this line in `debian/fix.copyright` file:
 
     ! Files:'*' Copyright=~s/\s*".*//
 
-As before, you can edit edit this file with your favorite editor.
+As before, you can edit edit this file with your favourite editor.
 `cme edit dpkg` will soon support this file as well.
 
 For more information, please see  section "Tweak results" of [Config::Model::Dpkg::Copyright man page](http://manpages.debian.org/cgi-bin/man.cgi?query=Config%3A%3AModel%3A%3ADpkg%3A%3ACopyright&apropos=0&sektion=0&manpath=Debian+unstable+sid&format=html&locale=en).
@@ -250,7 +250,7 @@ You should add an entry in `fill.copyright.blanks.yml` to ignore this file
 
 A file that trips the `licensecheck` bug described above is contained
 in a directory that contains no copyright information. I.e. no files
-in there have a copyright statement. YOu chouls use `licensecheck` to
+in there have a copyright statement. You should use `licensecheck` to
 identify the file tripping the bug and set `fill.copyright.blanks.yml`
 to ignore it.
 
