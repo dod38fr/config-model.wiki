@@ -57,9 +57,6 @@ Read more to learn about [[objectives and properties of Config-Model]]
 
 ==Contacts==
 
-User mailing list:
-* [https://lists.sourceforge.net/lists/listinfo/config-model-users config-model-users at lists.sourceforge.net]
-
 Author:
 * ddumont at cpan.org or domi.dumont at free.fr or dod at debian.org
 
