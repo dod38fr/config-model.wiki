@@ -66,7 +66,7 @@ These editors are available for the following applications:
 	<td>
       <ul>
         <li>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-dpkg-perl">libconfig-model-dpkg-perl</a></li>
-        <li>git: <a href="https://anonscm.debian.org/cgit/pkg-perl/packages/libconfig-model-dpkg-perl.git">libconfig-model-dpkg-perl</a></li>
+        <li>git: <a href="https://salsa.debian.org/perl-team/modules/packages/libconfig-model-dpkg-perl">libconfig-model-dpkg-perl</a></li>
       </ul>
     </td>
 	<td>
