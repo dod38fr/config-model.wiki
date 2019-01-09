@@ -206,7 +206,7 @@ These editors are available for the following applications:
   </tr>
 </table>
 
-==Available backend==
+==Available backends==
 
 Comment supported means that comments in configuration files are preserved and shown in the GUI as annotations. Otherwise, comments are discarded.
 
