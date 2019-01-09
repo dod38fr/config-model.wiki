@@ -246,7 +246,7 @@ Comment supported means that comments in configuration files are preserved and s
   </tr>
   <tr>
     <td> YAML </td>
-	<td> Provided by <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/Backend/Yaml.pm"> Config::Model::Backend::Yaml</a> </td>
+	<td> Provided by <a href="https://metacpan.org/pod/Config::Model::Backend::Yaml"> Config::Model::Backend::Yaml</a> </td>
 	<td> no</td>
   </tr>
   <tr>
