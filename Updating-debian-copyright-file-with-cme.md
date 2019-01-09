@@ -101,9 +101,8 @@ silently skipped. You should edit a similar file until the list if
 skipped files shown by `scan-copyrights` is reduced to a reasonable
 size (or empty, depending of your definition of "reasonable").
 
-You can edit this YAML file with your favourite editor.
-
-You can also use the GUI provided by `cme edit dpkg`:
+You can edit this YAML file with your favourite editor or wth the GUI
+provided by `cme edit dpkg`:
 
 ![cme-dpkg-scan-cop-patterns](images/cme-dpkg-scan-cop-patterns.png)
 
