@@ -24,7 +24,7 @@ Hence a lot of work is still required to get a proper
 The command `cme update dpkg-copyright` aims to make this task much
 easier. When run, the `debian/copyright` file is created or updated:
 
-* copyright are coalesced when possible (i.e. 2001,2002,2003-2005 is changed to 2001-2005)
+* copyright years are coalesced when possible (i.e. 2001,2002,2003-2005 is changed to 2001-2005)
 * file entries same copyright (same owner and years) and same license are grouped, group of files may be represented with a wild card (`*`)
 * license text is filled with actual text for the most popular licenses
 
