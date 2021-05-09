@@ -1,5 +1,12 @@
 
-This page explains how to use [cme]( http://search.cpan.org/dist/App-Cme/bin/cme) to manage ssh configuration. `cme` supports user ssh configuration (i.e. `~/.ssh/config`) or system sshd configuration (i.e. `/etc/ssh/sshd_config`).
+This page explains how to use [cme]( http://search.cpan.org/dist/App-Cme/bin/cme) to manage OpenSsh configuration. 
+
+`cme` provides:
+* a configuration checker for OpenSsh configuration files
+* a configuration editor graphical interface for OpenSsh configuration files. This interface also provides integrated documentation for all configuration parameters of OpenSsh.
+
+
+`cme` supports user ssh configuration (i.e. `~/.ssh/config`) or system sshd configuration (i.e. `/etc/ssh/sshd_config`).
 
 ## Installation
 ### Debian/Ubuntu
@@ -43,25 +50,33 @@ checking data
 check done
 ```
 
-The `edit` `modify` and `shell` commands described below can be applied the same way to `system-ssh`.
+Likewise, `/etc/ssh/sshd_config` can be edited with:
+``` 
+sudo cme edit sshd 
+```
+
+
+The `edit` `modify` and `shell` commands described below can be applied the same way to `system-ssh` or `sshd`.
+
+
 
 ### Editing your configuration with a graphical interface
 
-Once you run `cme edit ssh`, you will see a window like:
+Once you run `cme edit ssh`, you see a window like:
 
 ![TkUI main screenshot](images/cme-ssh-001.png)
 
-Most of you configuration will probably be in the `Host` section. This section is open in he screenshot above.
+Most of you configuration will probably be in the `Host` section. This section is opened in the screenshot above.
 
 Since ssh features a lot of options, you may want to click on `show only custom values` button (top right) to hide unmodified configuration values:
 
 ![TkUI main custom values](images/cme-ssh-002.png)
 
-The green arrow means that the value is different from the default value. For instance, for host gandal, ForwardAgent is set to 1.
+The green arrow means that the value is different from the default value. For instance, for host _gandalf_, `ForwardAgent` is set to 1.
 
 To change a value (e.g. `ForwardX11Trusted`), you can:
 * right-click on `ForwardX11Trusted`
-* click on the new checkbox on top right (or click `back to default` button
+* click on the new checkbox on top right (or click `back to default` button)
 * click on `store` button
 
 ![TkUI main edit value](images/cme-ssh-003.png)
