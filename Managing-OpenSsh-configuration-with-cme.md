@@ -66,13 +66,13 @@ Once you run `cme edit ssh`, you see a window like:
 
 ![TkUI main screenshot](images/cme-ssh-001.png)
 
-Most of you configuration will probably be in the `Host` section. This section is opened in the screenshot above.
+Most of your configuration is probably in the `Host` section. This section is opened in the screenshot above.
 
 Since ssh features a lot of options, you may want to click on `show only custom values` button (top right) to hide unmodified configuration values:
 
 ![TkUI main custom values](images/cme-ssh-002.png)
 
-The green arrow means that the value is different from the default value. For instance, for host _gandalf_, `ForwardAgent` is set to 1.
+The green arrow means that the value is different from the default value. For instance, for host _gandalf_, `ForwardAgent` is set to `yes`.
 
 To change a value (e.g. `ForwardX11Trusted`), you can:
 * right-click on `ForwardX11Trusted`
@@ -131,7 +131,7 @@ You can migrate your old ssh configuration file (```~/.ssh/config```) with the f
 cme migrate ssh
 ```
 
-Note: migration is quite simple: drop old parameters that are now ignored by ssh (e.g. 
+Note: migration is quite simple: it drops old parameters that are now ignored by ssh (e.g. 
 [```UseRsh```](http://search.cpan.org/dist/Config-Model-OpenSsh/lib/Config/Model/models/Ssh/HostElement.pod#UseRsh)
 and [```FallBackToRsh```](http://search.cpan.org/dist/Config-Model-OpenSsh/lib/Config/Model/models/Ssh/HostElement.pod#FallBackToRsh``` ).
 
@@ -148,10 +148,10 @@ This command migrates
 ### modification of configuration 
 
 You can use the `modify` subcommand of `cme` to perform a similar task on the
-command line:
+command line. For instance:
 
 ```
-$ cme modify ssh  Host:gandalf  ForwardX11Trusted=0
+$ cme modify ssh Host:gandalf ForwardX11Trusted=0
 cme: using Ssh model
 
 Changes applied to ssh configuration:
