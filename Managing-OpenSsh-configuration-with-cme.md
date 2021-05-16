@@ -28,6 +28,21 @@ Run:
     cpanm Config::Model::OpenSsh
     cpanm Config::Model::TkUI
 
+## Convention of version number
+
+To help people understand which version of OpenSsh is supported,
+`Config::Model::OpenSsh` version number include the supported version of OpenSsh.
+
+The convention is
+
+    <major_version>.<OpenSshVersion>.<minor version>
+
+For instance, `Config::Model::OpenSsh` version `2.8.4.3` means:
+
+* major version is 2
+* supported version of OpenSsh is 8.4
+* minor version is 3
+
 ## Usage
 ### Checking your configuration
 
