@@ -146,7 +146,7 @@ These editors are available for the following applications:
         <li>git: <a href="https://github.com/dod38fr/config-model-kerberos">config-model-kerberos</a></li>
       </ul>
     </td>
-    <td> Kerberos model (contribured by Peter Knowles). This project is orphaned and looking for maintainer </td>
+    <td> Kerberos model (contributed by Peter Knowles). This project is orphaned and looking for maintainer </td>
   </tr>
 </table>
 
