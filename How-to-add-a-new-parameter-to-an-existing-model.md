@@ -1,12 +1,18 @@
 ## Introduction
 
-This page explains with an example how to improve an existing model. The techniques shown is this example can be applied to most configuration models. 
+This page explains with an example how to improve an existing
+model.
 
-## What's wrong with OpenSsh model ?
+This example is based on OpenSsh model before major version 2. Now
+OpenSsh model is generated from its documentation, so this example is
+not really useful for OpenSsh. But it can be useful for models written manually.
 
-A ssh_config file containing the ControlPersist parameter triggers an error. This parameter is missing for the OpenSsh model.
+## What was wrong with OpenSsh model ?
 
-Let's see how can this be fixed.
+A while ago, a ssh_config file containing the ControlPersist parameter
+triggered an error. This parameter was missing from OpenSsh model.
+
+Let's see how this was fixed.
 
 ## get the source Luke
 
