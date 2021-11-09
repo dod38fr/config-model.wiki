@@ -85,7 +85,7 @@ The =edit= =modify= and =shell= commands described below for
 Once you run =cme edit systemd-user=, you will see a window like:
 
 #+CAPTION: TkUI main screenshot
-[[file:images/cme-systemd/user-001.jpg]]
+[[images/cme-systemd/user-001.jpg]]
 
 Most of your configuration will probably be in the =service= section.
 This section is shown in the screenshot above. It contains user services
