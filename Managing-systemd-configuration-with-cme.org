@@ -15,15 +15,15 @@ configuration files located in =~/.config/systemd/user=.
 
 On Debian/Ubuntu:
 
-#+BEGIN_EXAMPLE
+#+BEGIN_SRC shell
   apt-get install cme libconfig-model-systemd-perl
-#+END_EXAMPLE
+#+END_SRC
 
 To get the optional graphical interface, add:
 
-#+BEGIN_EXAMPLE
+#+BEGIN_SRC shell
   apt-get install libconfig-model-tkui-perl
-#+END_EXAMPLE
+#+END_SRC
 
 *** Others
     :PROPERTIES:
@@ -32,11 +32,11 @@ To get the optional graphical interface, add:
 
 Run
 
-#+BEGIN_EXAMPLE
+#+BEGIN_SRC shell
   cpanm App::Cme
   cpanm Config::Model::Systemd
   cpanm Config::Model::TkUI
-#+END_EXAMPLE
+#+END_SRC
 
 ** Usage
    :PROPERTIES:
@@ -231,7 +231,7 @@ You can use the =modify= subcommand of =cme= to perform configuration
 modifications with a command line:
 
 #+BEGIN_EXAMPLE
-   cme modify systemd-user 'service:"free-imap-tunnel@" Unit Description="Tunnel IMAPS connections to Free with Systemd"'
+  $ cme modify systemd-user 'service:"free-imap-tunnel@" Unit Description="Tunnel IMAPS connections to Free with Systemd"'
   cme: using Systemd model
 
   Changes applied to systemd-user configuration:
@@ -251,13 +251,13 @@ Starting from
 [[http://search.cpan.org/dist/Config-Model/][Config::Model]] 2.086,
 =cme()= function can be used to modify Systemd configuration:
 
-#+BEGIN_EXAMPLE
+#+BEGIN_SRC perl
   use strict;
   use warnings;
   use Config::Model qw/cme/;
 
-  cme('systemd-user)->modify('service:"free-imap-tunnel@" Unit Description="Tunnel IMAPS connections to Free with Systemd"');
-#+END_EXAMPLE
+  cme('systemd-user')->modify('service:"free-imap-tunnel@" Unit Description="Tunnel IMAPS connections to Free with Systemd"');
+#+END_SRC
 
 For more details, see
 [[http://search.cpan.org/dist/Config-Model-Systemd/lib/Config/Model/Systemd.pm#Use_in_Perl_program][Systemd
