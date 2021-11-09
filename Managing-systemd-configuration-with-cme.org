@@ -113,14 +113,14 @@ The content of this file can be accessed by opening =service= and then
 =free-imap-tunnel=:
 
 #+CAPTION: TkUI main screenshot
-[[file:images/cme-systemd/user-free-imap-service-1.jpg]]
+[[./images/cme-systemd/user-free-imap-service-1.jpg]]
 
 Since Systemd features a lot of options, you may want to click on
 =show only custom values= button (top right) to hide unmodified
 configuration values:
 
 #+CAPTION: TkUI main screenshot
-[[file:images/cme-systemd/user-free-imap-service-2.jpg]]
+[[./images/cme-systemd/user-free-imap-service-2.jpg]]
 
 The image above shows the parameters set up by user for the service
 (highlighted by the green arrow): * the Unit description * the parameter
@@ -138,7 +138,7 @@ To change a value (e.g. =StandardInput=), you: * double-click on
 in the "Edit value" widget * click on =store= button
 
 #+CAPTION: TkUI main edit value
-[[file:images/cme-systemd/user-free-imap-service-3.jpg]]
+[[./images/cme-systemd/user-free-imap-service-3.jpg]]
 
 Once, this is done, you need to save the changes to the configuration by
 clicking on File->save menu.
