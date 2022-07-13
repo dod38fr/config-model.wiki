@@ -97,7 +97,7 @@ list. For instance `moarvm` package contains something like:
 
 This file forces `licensecheck` to parse `asm`, `lua`, `nqp` and
 others files. The files matching a pattern in the ignore section are
-silently skipped. You should edit a similar file until the list if
+silently skipped. You should edit a similar file until the list of
 skipped files shown by `scan-copyrights` is reduced to a reasonable
 size (or empty, depending of your definition of "reasonable").
 
