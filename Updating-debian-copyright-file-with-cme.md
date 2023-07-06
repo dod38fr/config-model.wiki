@@ -219,7 +219,7 @@ For instance, if the extracted copyright contains:
     Copyright: 2014-2015, Adam Kennedy <adamk@cpan.org> "foobar
     License: Artistic or GPL-1+
 
-You may add this line in `debian/fix.copyright` file:
+You may add this line in `debian/fix.scanned.copyright` file:
 
     ! Files:'*' Copyright=~s/\s*".*//
 
