@@ -473,6 +473,25 @@ index 228c75c..fe2a73d 100644
 
 #+end_example
 
+** Run script many times
+
+Debian perl team often maintain hundred of package. Starting with cme
+v1.042, =cme run= accepts a ==--foreach= option to execute a run
+scripts on several packages.
+
+This option accepts a list of directories:
+#+begin_example
+cme run rm-arm-arch -foreach "raku-json-fast raku-librarycheck"
+#+end_example
+
+Alternatively, a pipe can be used to send the directory list:
+#+begin_example
+echo raku-* | cme run rm-arm-arch --foreach -
+#+end_example
+
+Combined with commit option, a lot of modifications can be done with
+little work.
+
 ** Fuse my files
 :PROPERTIES:
 :CUSTOM_ID: fuse-my-files
