@@ -396,13 +396,51 @@ text with the original license:
 #+begin_example
 mkdir myfuse
 cme fusefs dpkg-copyright -fuse-dir myfuse/
-diff expat.txt myfuse/License/Expat/text
+#+end_example
+
+Then, cme provides files that gives access to =debian/copyright= contents:
+#+begin_example
+$ tree myfuse/
+myfuse/
+├── Comment
+├── Copyright
+├── Disclaimer
+├── Files
+│   ├── *
+│   │   ├── Comment
+│   │   ├── Copyright
+│   │   └── License
+│   │       ├── full_license
+│   │       └── short_name
+│   └── lib<slash>Config<slash>Model<slash>models<slash>*
+│       ├── Comment
+│       ├── Copyright
+│       └── License
+│           ├── full_license
+│           └── short_name
+├── Files-Excluded
+├── Format
+├── Global-License
+│   ├── full_license
+│   └── short_name
+├── License
+│   └── LGPL-2.1
+│       └── text
+├── Source
+├── Upstream-Contact
+│   └── 0
+└── Upstream-Name
+#+end_example
+
+You can then check the diff of the license file:
+#+begin_example
+meld lpg2.1.txt myfuse/License/LGPL2.1/text
 #+end_example
 
 You can use your favourite editor to modify the license text:
 
 #+begin_example
-emacs myfuse/License/Expat/text
+emacs myfuse/License/LGPL2.1/text
 #+end_example
 
 To unmount the fuse file system (and save any changes), run:
