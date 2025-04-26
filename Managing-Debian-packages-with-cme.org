@@ -413,6 +413,66 @@ Changes applied to dpkg-control configuration:
 In the example above, only =Build-Depends= was modified, the other
 dependencies were already sorted.
 
+See [[https://metacpan.org/pod/Config::Model::Loader#load-string-syntax][Load string syntax doc]] for details on the content of =load:= parameter.
+
+** Run script and commit your modification
+
+You can modify and commit in the same command.
+
+Either with =--commit= option:
+
+#+begin_example
+$ cme run sort-dependencies --commit "all sorted out"
+Lecture des listes de paquets... Fait
+Construction de l'arbre des dépendances... Fait
+Lecture des informations d'état... Fait
+
+Changes applied to dpkg-control configuration:
+- source Build-Depends: sorted
+[master 85e9243] all sorted out
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+#+end_example
+
+or with a script parameter, in which case the =--commit= option is not necessary:
+
+#+begin_example
+$ cat ~/.cme/scripts/sort-dependencies
+app: dpkg-control
+load: source Build-Depends:.sort Build-Depends-Indep:.sort - binary:~/.*/ Depends:.sort
+doc: sort all package dependencies in debian/control file
+commit: all sorted out
+#+end_example
+
+Here's the commit done:
+
+#+begin_example
+$ git show
+commit 85e92432cf0635f9b5d4afe6cc44eed53963c980 (HEAD -> master)
+Author: Dominique Dumont <dod@[redacted].org>
+Date:   Sat Apr 26 17:30:33 2025 +0200
+
+    all sorted out
+
+diff --git a/debian/control b/debian/control
+index 228c75c..fe2a73d 100644
+--- a/debian/control
++++ b/debian/control
+@@ -7,11 +7,11 @@ Priority: optional
+ Build-Depends: debhelper-compat (= 13),
+                dh-dist-zilla,
+                dh-sequence-dist-zilla,
+-               libdist-zilla-plugins-cjm-perl,
+                libdist-zilla-plugin-podweaver-perl,
+                libdist-zilla-plugin-prepender-perl,
+                libdist-zilla-plugin-run-perl,
+                libdist-zilla-plugin-signature-perl,
++               libdist-zilla-plugins-cjm-perl,
+                libmodule-build-perl,
+                libpod-elemental-transformer-list-perl,
+                libpod-weaver-section-support-perl,
+
+#+end_example
+
 ** Fuse my files
 :PROPERTIES:
 :CUSTOM_ID: fuse-my-files
