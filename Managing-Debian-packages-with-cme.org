@@ -385,6 +385,34 @@ This example sorts all =Files= entries in the copyright file:
 cme modify dpkg-copyright -save 'Files:.sort'
 #+end_example
 
+** Create your modification scripts
+
+Typing the one-liners shown above can become tiresome.
+
+In that case, you can store these instructions in =~/.cme/scripts=.
+
+Here's an example:
+#+begin_example
+$ cat ~/.cme/scripts/sort-dependencies
+app: dpkg-control
+load: source Build-Depends:.sort Build-Depends-Indep:.sort - binary:~/.*/ Depends:.sort
+doc: sort all package dependencies in debian/control file
+#+end_example
+
+Then, you can run:
+#+begin_example
+$ cme run sort-dependencies
+Lecture des listes de paquets... Fait
+Construction de l'arbre des dépendances... Fait
+Lecture des informations d'état... Fait
+
+Changes applied to dpkg-control configuration:
+- source Build-Depends: sorted
+#+end_example
+
+In the example above, only =Build-Depends= was modified, the other
+dependencies were already sorted.
+
 ** Fuse my files
 :PROPERTIES:
 :CUSTOM_ID: fuse-my-files
