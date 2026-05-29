@@ -89,20 +89,6 @@ These editors are available for the following applications:
 	<td>Editor and validator of <tt>/etc/popularity-contest.conf</tt></td>
   </tr>
   <tr>
-    <td> <a href="https://wiki.debian.org/Multistrap">Debian Multistrap</a> </td>
-	<td>
-      <ul>
-        <li>
-          cpan: within <a href="http://search.cpan.org/dist/Config-Model">Config::Model</a>.
-          See <a href="http://search.cpan.org/dist/Config-Model/lib/Config/Model/models/Multistrap.pod">doc</a>
-        </li>
-        <li>Debian: <a href="https://tracker.debian.org/pkg/libconfig-model-perl">libconfig-model-perl</a></li>
-        <li>git: <a href="https://github.com/dod38fr/config-model/blob/master/lib/Config/Model/models/Multistrap.pl">within libconfig-model-perl</a></li>
-      </ul>
-	</td>
-	<td>Editor and validator of Multistrap configuration file.</td>
-  </tr>
-  <tr>
     <td> Config::Model (dogfooding)</td>
 	<td>
       <ul>
