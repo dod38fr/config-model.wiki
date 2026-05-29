@@ -5,7 +5,7 @@ different colors highlight the provider of the different parts:
 * In blue: provided by a developer
 * In green: provided by end user
 
-[[https://github.com/dod38fr/config-model/raw/master/doc/3_tier_en.png|center]]
+[[https://github.com/dod38fr/config-model-doc/raw/master/3_tier_en.png|center]]
 
 ==Description==
 A configuration tool based on Config::Model will be made of 3 parts :
