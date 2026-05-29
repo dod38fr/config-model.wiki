@@ -1,3 +1,3 @@
 * Download Perl distribution from [http://search.cpan.org/~ddumont/ CPAN]
-* On Debian/Ubuntu, run 'aptitude install libconfig-model-perl'
+* On Debian/Ubuntu, run 'aptitude install cme'
 * On Mageia, run 'yum install perl-Config-Model'
